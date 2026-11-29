@@ -60,36 +60,32 @@ body {
     gap: 20px;
 }
 
-.btnWhite{
+.heroSection .btnWhite{
     padding: 7px 35px;
     background: var(--cream-color);
-    border: 1px solid transparent;
     border-radius: 7px;
     text-decoration: none;
-    font-size: 15px;
-    font-weight: 500;
+    font-size: 13px;
+    font-weight: 600;
     color: var(--exspreso-color);
     transition: all .3s ease;
 }
-.btnWhite:hover{
-    background: none;
-    text-decoration: none;
-    border: 1px solid var(--cream-color);
-    color: var(--cream-color);
+.heroSection .btnWhite:hover{
+    background: #a9a8a6;
 }
 
-.btnTrans{
+.heroSection .btnTrans{
     padding: 7px 10px;
     background: none;
     border-radius: 7px;
     text-decoration: none;
-    font-size: 15px;
-    font-weight: 500;
+    font-size: 13px;
+    font-weight: 600;
     border: 1px solid var(--cream-color);
     color: var(--cream-color);
     transition: all .3s ease;
 }
-.btnTrans:hover{
+.heroSection .btnTrans:hover{
     background: var(--cream-color);
     text-decoration: none;
     border: 1px solid transparent;
@@ -111,11 +107,11 @@ body {
 }
 
 
-/* === Kategori section === */
+/* ================================= Kategori section =============================== */
 .katalogSection{
     display: flex;
     flex-direction: column;
-    padding: 80px;
+    padding: 80px 80px 40px 80px;
     gap: 30px;
 }
 
@@ -185,12 +181,12 @@ body {
 }
 
 
-/* === menu unggulan === */
+/* ============================================= menu unggulan =========================================== */
 .menuSection{
     display: flex;
     flex-direction: column;
-    padding: 80px;
-    gap: 30px;
+    padding: 40px 80px;
+    gap: 15px;
 }
 
 .menuSection .menuPageTittle{
@@ -205,9 +201,329 @@ body {
     font-weight: 600;
 }
 
-.menuUnggulan{
+.menuSection .menuPageTittle a{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    padding: 7px 15px;
+    background: var(--cream-color);
+    border-radius: 7px;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--exspreso-color);
+    transition: all .3s ease;
+}
+.menuSection .menuPageTittle a:hover{
+    background: #a9a8a6;
+    text-decoration: none;
+}
+
+.menuSection .menuUnggulan{
     display: flex;
     justify-content: space-between;
+}
+
+.menuSection .menuUnggulan .menuCard{
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    background: #3b29239e;
+    border-radius: 5px;
+    border: 2px solid var(--exspreso-color);
+    box-shadow: 4px 4px 10px #00000045;
+    height: fit-content;
+    width: 270px;
+}
+
+.menuSection .menuUnggulan .menuCard img {
+    width: 100%;
+    height: 240px;
+    object-fit: contain;
+    object-position: center;
+    border-radius: 3px 3px 0 0;
+    display: block;
+}
+
+/* Link yang menutupi seluruh card */
+.menuSection .menuUnggulan .menuCard .cardLink {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+}
+
+.menuSection .menuUnggulan .menuCard .infoMenu{
+    position: relative;
+    z-index: 2;
+    pointer-events: none;
+    display: flex;
+    flex-direction: column;
+    gap:auto;
+    padding: 20px;
+    color: var(--cream-color);
+}
+
+.menuSection .menuUnggulan .menuCard .infoMenu h3{
+    font-size: 22px;
+    font-weight: 600;
+}
+.menuSection .menuUnggulan .menuCard .infoMenu p{
+    font-size: 12px;
+    font-weight: 400;
+    opacity: 70%;
+    text-align: justify;
+}
+
+.menuSection .menuUnggulan .menuCard .infoMenu .menuBottom {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.menuSection .menuUnggulan .menuCard .infoMenu .menuBottom h4{
+    align-self: flex-start;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+/* Tombol keranjang tetap bisa diklik */
+.menuSection .menuUnggulan .menuCard .infoMenu .menuBottom .btnCart {
+    position: relative;
+    z-index: 3;
+    pointer-events: auto;
+    align-self: center;
+    padding: 8px 90px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    background: var(--cream-color);
+    border: none;
+    outline: none;
+    border-radius: 7px;
+    font-weight: 600;
+    cursor: pointer;
+    color: var(--exspreso-color);
+}
+
+
+/* ============================================= promo unggulan =========================================== */
+.promoSection{
+    position: relative;
+    background: var(--bgBlack-color);
+    padding: 70px 0;
+}
+
+.promoSection .promo{
+    display: flex;
+    gap: 20px;
+    padding: 0 70px;
+    overflow-x: scroll;
+    scrollbar-width: none;
+    width: 100%;
+}
+
+.promoSection .promo img{
+    width: 100%;
+    border-radius: 10px;
+}
+
+
+
+/* ========================================= komitment unggulan =========================================== */
+.komitmenSection{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    background: var(--bgBlack-color);
+    padding: 70px;
+}
+
+.komitmenSection h2{
+    color: var(--cream-color);
+    font-size: 30px;
+    font-weight: 600;
+}
+
+.komitmenSection h2::after {
+    content: "";
+    display: block;
+    width:70%;
+    height: 3px;
+    background: var(--mocha-color);
+    border-radius: 2px;
+}
+
+.komitmenSection .komitmen{
+    display: flex;
+    background-color: #3b29239e;
+    padding: 10px;
+    border-radius: 10px;
+    border: 2px solid var(--exspreso-color);
+
+}
+
+.komitmenSection .komitmen .cardKomitmen{
+    display: block;
+    padding: 10px 5px 10px 15px;
+    border-right: 1px solid var(--mocha-color);
+}
+
+.komitmenSection .komitmen .cardKomitmen:last-child {
+    border-right: none;
+    padding: 10px 0px 10px 15px;
+}
+
+.komitmenSection .komitmen .cardKomitmen .titleCard{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding-bottom: 7px;
+}
+
+.komitmenSection .komitmen .cardKomitmen .titleCard i{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+    color: var(--cream-color);
+    font-size: 40px;
+    background: #ff620045;
+    width: 60px;
+    height: 60px;
+}
+
+.komitmenSection .komitmen .cardKomitmen .titleCard h3{
+    color: var(--cream-color);
+    font-weight: 500;
+}
+
+.komitmenSection .komitmen .cardKomitmen p{
+    color: var(--cream-color);
+    font-size: 11px;
+    font-weight: 400;
+    opacity: 60%;
+}
+
+
+
+/* ========================================= Tentang Section ======================================= */
+.tentangSection {
+    display: flex;
+    justify-content: center;
+    gap: 35px;
+    padding: 70px;
+    background: var(--bgBlack-color);
+}
+
+.tentangSection .imgBrise {
+    position: relative;
+    width: 500px;
+    height: 400px;
+}
+
+.tentangSection .imgBrise img:first-child {
+    position: absolute;
+    bottom: 30px;
+    left: 0;
+    width: 270px;
+    box-shadow: 4px 4px 10px #00000045;
+    border-radius: 10px;
+    transform: rotate(-10deg);
+}
+
+.tentangSection .imgBrise img:last-child {
+    position: absolute;
+    bottom: 10px;
+    left: 250px;
+    width: 230px;
+    box-shadow: 4px 4px 10px #00000045;
+    border-radius: 10px;
+    transform: rotate(10deg);
+}
+
+.tentangSection .info{
+    display: flex;
+    flex-direction: column;
+    /* gap: 5px; */
+    width: 570px;
+}
+
+.tentangSection .info h3{
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--cream-color);
+}
+
+.tentangSection .info h2{
+    position: relative;
+    color: var(--cream-color);
+    font-size: 30px;
+    font-weight: 600;
+}
+.tentangSection .info h2::after {
+    content: "";
+    display: block;
+    width:30%;
+    height: 3px;
+    color: var(--cream-color);
+    border-radius: 2px;
+}
+
+.tentangSection .info p{
+    margin: 20px 0;
+    font-size: 14px;
+    color: var(--cream-color);
+    opacity: 70%;
+}
+
+.tentangSection .info .sumberDaya{
+    display: flex;
+    justify-content: space-between;
+}
+
+.tentangSection .info .sumberDaya .card{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.tentangSection .info .sumberDaya .card img{
+    width: 40px;
+}
+.tentangSection .info .sumberDaya .card h4{
+    color: var(--cream-color);
+    font-size: 35px;
+    font-weight: 550;
+}
+.tentangSection .info .sumberDaya .card h5{
+    color: var(--cream-color);
+    font-size: 13px;
+    font-weight: 400;
+    opacity: 50%;
+}
+.tentangSection .info a{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 7px 45px;
+    margin: 20px 0;
+    width: fit-content;
+    background: var(--cream-color);
+    border-radius: 7px;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--exspreso-color);
+    transition: all .3s ease;
+}
+.tentangSection .info a:hover{
+    background: #a9a8a6;
+    text-decoration: none;
 }
 
 

@@ -1,0 +1,556 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Potta+One&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root{
+    --cream-color: #F7F1E8;
+    --beige-color: #D8C3A5;
+    --mocha-color: #9B6B43;
+    --exspreso-color: #3B2923;
+    --blackBg-color: #1E1E1E;
+
+    --bgBlack-color:#131313;
+    --prime-color:#FEFCFB;
+    --second-color:#FF6200;
+    --blackSecond-color: #292929;
+}
+
+a{
+    text-decoration: none;
+}
+
+body {
+    font-family: "Poppins", sans-serif;
+}
+
+/* ========================================= Hero Section ==================================================*/
+.heroSection{
+    position: relative;
+    background-image: url("../assets/blank.jpg");
+    background-size: auto;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding: 130px 70px 230px 70px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 15px;
+    color: var(--cream-color);
+}
+
+.heroSection h1, h3, p, .btn{
+    z-index: 2;
+}
+
+.heroSection h3{
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--second-color);
+}
+
+.heroSection h1{
+    font-family: "Potta One", system-ui;
+    font-size: 60px;
+    font-weight: 800;
+    line-height: 65px;
+}
+
+.heroSection p{
+    width: 55%;
+    font-size: 13px;
+    color: var(--prime-color);
+    opacity: 70%;
+}
+
+.heroSection .btn {
+    display: flex;
+    gap: 20px;
+}
+
+.heroSection .btn .btnWhite{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 7px 45px;
+    background: var(--second-color);
+    border-radius: 7px;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 500;
+    color: var(--prime-color);
+    transition: all .3s ease;
+}
+.heroSection .btn .btnWhite:hover{
+    background: #ec4300;
+    text-decoration: none;
+}
+
+.heroSection .btn .btnTrans{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 7px 20px;
+    background: none;
+    border-radius: 7px;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 500;
+    border: 1px solid var(--cream-color);
+    color: var(--prime-color);
+    transition: all .3s ease;
+}
+.heroSection .btn .btnTrans:hover{
+    background: var(--second-color);
+    text-decoration: none;
+    border: 1px solid transparent;
+    color: var(--prime-color);
+}
+
+.heroSection .imgMenu{
+    position: absolute;
+    width: 65%;
+    right: 0;
+    top: 0;
+    z-index: 1;
+}
+
+.heroSection .cloud{
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    z-index: 1;
+}
+
+
+
+/* ========================================= Katalog Section =======================================*/
+.katalogSection{
+    display: flex;
+    flex-direction: column;
+    background: #f9f9f9;
+    padding: 70px;
+    gap: 30px;
+}
+
+.katalogSection .searchBox {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+
+    width: 100%;
+    padding: 10px 35px;
+
+    border: 1.5px solid #000000a9;
+    border-radius: 15px;
+}
+
+.katalogSection .searchBox i {
+    font-size: 20px;
+    color: #ff5e00;
+}
+
+.katalogSection .searchBox input {
+    width: 100%;
+    background: transparent;
+    border: none;
+    outline: none;
+    font-size: 15px;
+    color: black;
+}
+
+.katalogSection .searchBox input::placeholder {
+    color: #888;
+}
+
+.katalogSection .kategoriMenu{
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+}
+
+.katalogSection .kategoriMenu .kategoriCard{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 4px 4px 10px #00000058;
+    width: 140px;
+    height: 140px;
+    transform: scale(1);
+    transition: all .3s ease;
+}
+
+.katalogSection .kategoriMenu .kategoriCard:hover{
+    transform: scale(1.05);
+}
+
+.katalogSection .kategoriMenu .kategoriCard img{
+    width: 70%;
+    height: 70%;
+}
+.katalogSection .kategoriMenu .kategoriCard h3{
+    font-size: 15px;
+    font-weight: 500;
+}
+
+
+
+/* ========================================= Menu Section =======================================*/
+.menuSection{
+    display: flex;
+    border-radius: 30px 30px 0 0;
+    background: var(--bgBlack-color);
+    flex-direction: column;
+    padding: 70px;
+    gap: 30px;
+}
+
+.menuSection .menuPageTittle{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.menuSection .menuPageTittle h2{
+    position: relative;
+    color: var(--prime-color);
+    font-size: 30px;
+    font-weight: 600;
+}
+.menuSection .menuPageTittle h2::after {
+    content: "";
+    display: block;
+    width:70%;
+    height: 3px;
+    background: var(--second-color);
+    border-radius: 2px;
+}
+.menuSection .menuPageTittle a{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 7px 25px;
+    background: var(--second-color);
+    border-radius: 7px;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 500;
+    color: var(--prime-color);
+    transition: all .3s ease;
+}
+.menuSection .menuPageTittle a:hover{
+    background: #ec4300;
+    text-decoration: none;
+}
+
+.menuSection .menuUnggulan{
+    display: flex;
+    justify-content: space-between;
+}
+
+.menuSection .menuUnggulan .menuCard{
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    background: var(--blackSecond-color);
+    border-radius: 5px;
+    box-shadow: 4px 4px 10px #00000045;
+    height: 400px;
+    width: 273px;
+}
+
+.menuSection .menuUnggulan .menuCard img{
+    border-radius: 5px 5px 0 0;
+}
+
+/* Link yang menutupi seluruh card */
+.menuSection .menuUnggulan .menuCard .cardLink {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+}
+
+.menuSection .menuUnggulan .menuCard .infoMenu{
+    position: relative;
+    z-index: 2;
+    pointer-events: none;
+    display: flex;
+    flex-direction: column;
+    gap:auto;
+    padding: 20px;
+    color: var(--cream-color);
+}
+
+.menuSection .menuUnggulan .menuCard .infoMenu h3{
+    font-size: 22px;
+    font-weight: 600;
+}
+.menuSection .menuUnggulan .menuCard .infoMenu p{
+    font-size: 12px;
+    font-weight: 400;
+    opacity: 70%;
+    text-align: justify;
+}
+
+.menuSection .menuUnggulan .menuCard .infoMenu .menuBottom {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.menuSection .menuUnggulan .menuCard .infoMenu .menuBottom h4{
+    align-self: flex-start;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+/* Tombol keranjang tetap bisa diklik */
+.menuSection .menuUnggulan .menuCard .infoMenu .menuBottom .btnCart {
+    position: relative;
+    z-index: 3;
+    pointer-events: auto;
+    align-self: center;
+    padding: 8px 90px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    background: var(--second-color);
+    border: none;
+    outline: none;
+    border-radius: 7px;
+    cursor: pointer;
+    color: var(--prime-color);
+}
+
+
+
+/* ========================================= Promo Section ======================================= */
+.promoSection{
+    position: relative;
+    background: var(--bgBlack-color);
+    padding: 70px 0;
+}
+
+.promoSection .promo{
+    display: flex;
+    gap: 20px;
+    padding: 0 70px;
+    overflow-x: scroll;
+    scrollbar-width: none;
+    width: 100%;
+}
+
+.promoSection .promo img{
+    width: 100%;
+    border-radius: 10px;
+}
+
+
+
+/* ========================================= Komitmen Section ======================================= */
+.komitmenSection{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    background: var(--bgBlack-color);
+    padding: 70px;
+}
+
+.komitmenSection h2{
+    position: relative;
+    color: var(--prime-color);
+    font-size: 30px;
+    font-weight: 600;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.komitmenSection h2::after {
+    content: "";
+    display: block;
+    width:70%;
+    height: 3px;
+    background: var(--second-color);
+    border-radius: 2px;
+}
+
+.komitmenSection .komitmen{
+    display: flex;
+    background-color: var(--blackBg-color);
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.komitmenSection .komitmen .cardKomitmen{
+    display: block;
+    padding: 10px 5px 10px 15px;
+    border-right: 1px solid var(--second-color);
+}
+
+.komitmenSection .komitmen .cardKomitmen:last-child {
+    border-right: none;
+    padding: 10px 0px 10px 15px;
+}
+
+.komitmenSection .komitmen .cardKomitmen .titleCard{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding-bottom: 7px;
+}
+
+.komitmenSection .komitmen .cardKomitmen .titleCard i{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+    color: var(--second-color);
+    font-size: 40px;
+    background: #ff620045;
+    width: 60px;
+    height: 60px;
+}
+
+.komitmenSection .komitmen .cardKomitmen .titleCard h3{
+    color: var(--prime-color);
+    font-weight: 500;
+}
+
+.komitmenSection .komitmen .cardKomitmen p{
+    color: var(--prime-color);
+    font-size: 11px;
+    font-weight: 400;
+    opacity: 60%;
+}
+
+
+/* ========================================= Tentang Section ======================================= */
+.tentangSection {
+    display: flex;
+    justify-content: center;
+    gap: 35px;
+    padding: 70px;
+    background: var(--bgBlack-color);
+}
+
+.tentangSection .imgBrise {
+    position: relative;
+    width: 500px;
+    height: 400px;
+}
+
+.tentangSection .imgBrise img:first-child {
+    position: absolute;
+    bottom: 30px;
+    left: 0;
+    width: 270px;
+    box-shadow: 4px 4px 10px #00000045;
+    border-radius: 10px;
+    transform: rotate(-10deg);
+}
+
+.tentangSection .imgBrise img:last-child {
+    position: absolute;
+    bottom: 10px;
+    left: 250px;
+    width: 230px;
+    box-shadow: 4px 4px 10px #00000045;
+    border-radius: 10px;
+    transform: rotate(10deg);
+}
+
+.tentangSection .info{
+    display: flex;
+    flex-direction: column;
+    /* gap: 5px; */
+    width: 570px;
+}
+
+.tentangSection .info h3{
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--second-color);
+}
+
+.tentangSection .info h2{
+    position: relative;
+    color: var(--prime-color);
+    font-size: 30px;
+    font-weight: 600;
+}
+.tentangSection .info h2::after {
+    content: "";
+    display: block;
+    width:30%;
+    height: 3px;
+    background: var(--second-color);
+    border-radius: 2px;
+}
+
+.tentangSection .info p{
+    margin: 20px 0;
+    font-size: 14px;
+    color: var(--prime-color);
+    opacity: 70%;
+}
+
+.tentangSection .info .sumberDaya{
+    display: flex;
+    justify-content: space-between;
+}
+
+.tentangSection .info .sumberDaya .card{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.tentangSection .info .sumberDaya .card img{
+    width: 40px;
+}
+.tentangSection .info .sumberDaya .card h4{
+    color: var(--prime-color);
+    font-size: 35px;
+    font-weight: 550;
+}
+.tentangSection .info .sumberDaya .card h5{
+    color: var(--prime-color);
+    font-size: 13px;
+    font-weight: 400;
+    opacity: 50%;
+}
+.tentangSection .info a{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 7px 45px;
+    margin: 20px 0;
+    width: fit-content;
+    background: var(--second-color);
+    border-radius: 7px;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 500;
+    color: var(--prime-color);
+    transition: all .3s ease;
+}
+.tentangSection .info a:hover{
+    background: #ec4300;
+    text-decoration: none;
+}
+
+
+
