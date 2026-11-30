@@ -10,12 +10,12 @@
 .footerSection .footerTop{
     display: flex;
     justify-content: space-between;
-    gap: 30px;
+    gap: 10px;
 }
 
 .footerSection .footerTop .title{
     display: block;
-    width: 35%;
+    width: 30%;
 }
 
 .footerSection .footerTop .title h2{
@@ -80,4 +80,56 @@
 }
 .footerSection .footerBottom h2 span{
     font-weight: 600;
+}
+
+/* Pencarian Cepat Footer */
+.footerSection .footerTop .menuFooter .search-box{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    width: 220px;
+    padding: 8px 10px;
+
+    border: 1.5px solid var(--cream-color);
+    border-radius: 10px;
+}
+
+.footerSection .footerTop .menuFooter .search-box input{
+    width: 100%;
+    min-width: 0;
+
+    background: transparent;
+    border: none;
+    outline: none;
+
+    color: var(--cream-color);
+    font-family: var(--main-font);
+    font-size: 12px;
+}
+
+.footerSection .footerTop .menuFooter .search-box input::placeholder{
+    color: var(--cream-color);
+    opacity: 50%;
+}
+
+.footerSection .footerTop .menuFooter .search-box button{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 7px 10px;
+    border: none;
+    border-radius: 6px;
+
+    background: var(--beige-color);
+    color: var(--exspreso-color);
+
+    font-size: 14px;
+    cursor: pointer;
+    transition: .3s ease;
+}
+
+.footerSection .footerTop .menuFooter .search-box button:hover{
+    background: var(--cream-color);
 }

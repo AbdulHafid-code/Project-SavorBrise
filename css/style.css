@@ -147,6 +147,32 @@ body {
     color: #888;
 }
 
+.searchBox button {
+    display: none;
+    padding: 6px 25px;
+    border: none;
+    border-radius: 8px;
+
+    background: var(--beige-color);
+    color: var(--exspreso-color);
+
+    font-family: var(--main-font);
+    font-size: 12px;
+    font-weight: 600;
+
+    cursor: pointer;
+    transition: .3s ease;
+}
+
+.searchBox button:hover {
+    background: var(--cream-color);
+}
+
+/* Button muncul ketika input tidak kosong */
+.searchBox input:not(:placeholder-shown) ~ button {
+    display: block;
+}
+
 .kategoriMenu{
     display: flex;
     justify-content: space-between;
@@ -159,6 +185,7 @@ body {
     align-items: center;
     justify-content: center;
     background: var(--beige-color);
+    color: var(--exspreso-color);
     border-radius: 10px;
     width: 140px;
     height: 140px;
@@ -525,9 +552,6 @@ body {
     background: #a9a8a6;
     text-decoration: none;
 }
-
-
-
 
 
 

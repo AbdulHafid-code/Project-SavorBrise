@@ -23,7 +23,7 @@ body {
     background: var(--blackBg-color);
 }
 
-/* Menu Section */
+/* ====================================== Menu Section ========================================= */
 .menuSection{
     position: relative;
     background-image: url("../assets/bgCoffee.jpg");
@@ -34,18 +34,42 @@ body {
     display: flex;
     flex-direction: column;
     justify-content: center;
-    gap: 35px;
+    gap: 15px;
     color: var(--cream-color);
 }
 
 .menuSection h1{
-    font-size: 80px;
+    font-size: 60px;
     font-weight: 800;
-    line-height: 75px;
+    line-height: 65px;
+}
+
+.heroSection h3{
+    font-size: 16px;
+}
+
+.heroSection h1, h3{
     z-index: 2;
 }
 
-/* === Kategori section === */
+.menuSection .blur{
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 50%;
+    background: linear-gradient(to bottom, #00000000, var(--blackBg-color));
+    z-index: 1;
+}
+
+/* ============================================= Kategori section ==================================== */
+.katalogSection{
+    display: flex;
+    flex-direction: column;
+    padding: 80px 80px 40px 80px;
+    gap: 30px;
+}
+
 .searchBox {
     display: flex;
     align-items: center;
@@ -56,7 +80,6 @@ body {
 
     border: 2px solid var(--cream-color);
     border-radius: 15px;
-    z-index: 2;
 }
 
 .searchBox i {
@@ -79,11 +102,37 @@ body {
     color: #888;
 }
 
+
+.searchBox button {
+    display: none;
+    padding: 6px 25px;
+    border: none;
+    border-radius: 8px;
+
+    background: var(--beige-color);
+    color: var(--exspreso-color);
+
+    font-family: var(--main-font);
+    font-size: 12px;
+    font-weight: 600;
+
+    cursor: pointer;
+    transition: .3s ease;
+}
+
+.searchBox button:hover {
+    background: var(--cream-color);
+}
+
+/* Button muncul ketika input tidak kosong */
+.searchBox input:not(:placeholder-shown) ~ button {
+    display: block;
+}
+
 .kategoriMenu{
     display: flex;
     justify-content: space-between;
     width: 100%;
-    z-index: 2;
 }
 
 .kategoriMenu .kategoriCard{
@@ -113,19 +162,95 @@ body {
     font-weight: 500;
 }
 
-.menuSection .blur{
-    position: absolute;
-    bottom: 0;
-    left: 0;
-    width: 100%;
-    height: 50%;
-    background: linear-gradient(to bottom, #00000000, var(--blackBg-color));
-    z-index: 1;
+
+/* ====================================== Daftar Menu Section ========================================= */
+.daftarMenu{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr) ;
+    gap: 10px;
+    padding: 80px 80px;
 }
 
 
-/* daftar menu */
-.daftarMenu{
-    display: grid;
-    padding: 80px 80px;
+.daftarMenu .menuCard{
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    background: #3b29239e;
+    border-radius: 5px;
+    border: 2px solid var(--exspreso-color);
+    box-shadow: 4px 4px 10px #00000045;
+    height: fit-content;
+    width: 270px;
+}
+
+.daftarMenu .menuCard img {
+    width: 100%;
+    height: 240px;
+    object-fit: contain;
+    object-position: center;
+    border-radius: 3px 3px 0 0;
+    display: block;
+}
+
+/* Link yang menutupi seluruh card */
+.daftarMenu .menuCard .cardLink {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+}
+
+.daftarMenu .menuCard .infoMenu{
+    position: relative;
+    z-index: 2;
+    pointer-events: none;
+    display: flex;
+    flex-direction: column;
+    gap:auto;
+    padding: 20px;
+    color: var(--cream-color);
+}
+
+.daftarMenu .menuCard .infoMenu h3{
+    font-size: 22px;
+    font-weight: 600;
+}
+.daftarMenu .menuCard .infoMenu p{
+    font-size: 12px;
+    font-weight: 400;
+    opacity: 70%;
+    text-align: justify;
+}
+
+.daftarMenu .menuCard .infoMenu .menuBottom {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.daftarMenu .menuCard .infoMenu .menuBottom h4{
+    align-self: flex-start;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+/* Tombol keranjang tetap bisa diklik */
+.daftarMenu .menuCard .infoMenu .menuBottom .btnCart {
+    position: relative;
+    z-index: 3;
+    pointer-events: auto;
+    align-self: center;
+    padding: 8px 90px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    background: var(--cream-color);
+    border: none;
+    outline: none;
+    border-radius: 7px;
+    font-weight: 600;
+    cursor: pointer;
+    color: var(--exspreso-color);
 }

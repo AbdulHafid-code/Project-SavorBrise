@@ -8,7 +8,7 @@
     <!-- link css -->
     <link rel="stylesheet" href="../css/navbar.css">
     <link rel="stylesheet" href="../css/menu.css">
-    <link rel="stylesheet" href="../css/cardMenu.css">
+    <link rel="stylesheet" href="../css/footer.css">
 
     <!-- bootstrap icon -->
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
@@ -19,7 +19,7 @@
 
     <!-- navbar -->
     <header id="navbarSection" class="navbarSection">
-        <div class="logo"><a href="">SavorBrise.</a></div>
+        <div class="logo"><a href="../Index.html">SavorBrise.</a></div>
 
         <ul class="menu">
             <li><a href="../Index.html">Beranda</a></li>
@@ -38,13 +38,23 @@
     <main>
         <!-- header menu -->
         <section id="menuSection" class="menuSection">
-            <h1>PILIH YANG<span style="color: var(--mocha-color);"> TERSEDIA</span><br> BUKAN YANG <span
-                    style="color: var(--beige-color);">TIDAK ADA</span></h1>
+            <h1>Pilih Yang <span style="color: var(--mocha-color);">Tersedia</span> <br>Bukan Yang <span
+                    style="color: var(--beige-color);">Tidak Ada</span></h1>
+            <h3>SavorBrise. - Nikmati Setiap <span style="color: var(--mocha-color);">Rasa</span>, Ciptakan <span
+                    style="color: var(--beige-color);">Cerita</span>.</h3>
 
+            <div class="blur"></div>
+        </section>
+
+        <!-- search dan kataloh menu section -->
+        <section id="katalogSection" class="katalogSection">
             <!-- search -->
-            <form class="searchBox">
+            <form class="searchBox" action="Menu.html" method="GET">
                 <i class="bi bi-search"></i>
                 <input type="search" placeholder="Telusuri Menu...">
+                <button type="submit">
+                    Cari
+                </button>
             </form>
 
             <!-- katalog -->
@@ -84,58 +94,270 @@
                     <h3>Main Course</h3>
                 </div>
             </div>
-
-            <div class="blur"></div>
         </section>
 
         <!-- daftar menu section -->
         <section id="daftarMenu" class="daftarMenu">
 
-            <!-- 1 -->
-            <a href="">
-                <div class="menuCard">
-                    <img src="../assets/menu/waffle.png" alt="">
-                    <div class="infoMenu">
-                        <h3>Coffee Latte</h3>
-                        <p>Kopi Latte Lembut Dimulut Dengan Aroma Kopi Robusta.</p>
-                        <div>
-                            <h4>Rp 15.000</h4>
-                            <i class="bi bi-basket"></i>
-                        </div>
+            <div class="menuCard">
+                <img src="../assets/menu/ice.png" alt="Coffee Latte">
+                <div class="infoMenu">
+                    <h3>Coffee Latte</h3>
+                    <p>Kopi Latte Lembut Dimulut Dengan Aroma Kopi Robusta.</p>
+                    <div class="menuBottom">
+                        <h4>Rp 15.000</h4>
+                        <button class="btnCart" type="button">
+                            <i class="bi bi-basket"></i> <span>Pesan</span>
+                        </button>
                     </div>
                 </div>
-            </a>
 
-        </section>
-
-        <!-- pagination section -->
-        <section id="paginationSection">
-            <div class="pagination">
-                <a href="#">‹</a>
-                <a href="#">1</a>
-                <a href="#">2</a>
-                <a href="#">›</a>
+                <!-- Link untuk seluruh card -->
+                <a href="detail-menu.html" class="cardLink" aria-label="Lihat detail Coffee Latte">
+                </a>
             </div>
+            <div class="menuCard">
+                <img src="../assets/menu/waffle.png" alt="Coffee Latte">
+                <div class="infoMenu">
+                    <h3>Coffee Latte</h3>
+                    <p>Kopi Latte Lembut Dimulut Dengan Aroma Kopi Robusta.</p>
+                    <div class="menuBottom">
+                        <h4>Rp 15.000</h4>
+                        <button class="btnCart" type="button">
+                            <i class="bi bi-basket"></i> <span>Pesan</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Link untuk seluruh card -->
+                <a href="detail-menu.html" class="cardLink" aria-label="Lihat detail Coffee Latte">
+                </a>
+            </div>
+            <div class="menuCard">
+                <img src="../assets/menu/ice.png" alt="Coffee Latte">
+                <div class="infoMenu">
+                    <h3>Coffee Latte</h3>
+                    <p>Kopi Latte Lembut Dimulut Dengan Aroma Kopi Robusta.</p>
+                    <div class="menuBottom">
+                        <h4>Rp 15.000</h4>
+                        <button class="btnCart" type="button">
+                            <i class="bi bi-basket"></i> <span>Pesan</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Link untuk seluruh card -->
+                <a href="detail-menu.html" class="cardLink" aria-label="Lihat detail Coffee Latte">
+                </a>
+            </div>
+            <div class="menuCard">
+                <img src="../assets/menu/waffle.png" alt="Coffee Latte">
+                <div class="infoMenu">
+                    <h3>Coffee Latte</h3>
+                    <p>Kopi Latte Lembut Dimulut Dengan Aroma Kopi Robusta.</p>
+                    <div class="menuBottom">
+                        <h4>Rp 15.000</h4>
+                        <button class="btnCart" type="button">
+                            <i class="bi bi-basket"></i> <span>Pesan</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Link untuk seluruh card -->
+                <a href="detail-menu.html" class="cardLink" aria-label="Lihat detail Coffee Latte">
+                </a>
+            </div>
+            <div class="menuCard">
+                <img src="../assets/menu/ice.png" alt="Coffee Latte">
+                <div class="infoMenu">
+                    <h3>Coffee Latte</h3>
+                    <p>Kopi Latte Lembut Dimulut Dengan Aroma Kopi Robusta.</p>
+                    <div class="menuBottom">
+                        <h4>Rp 15.000</h4>
+                        <button class="btnCart" type="button">
+                            <i class="bi bi-basket"></i> <span>Pesan</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Link untuk seluruh card -->
+                <a href="detail-menu.html" class="cardLink" aria-label="Lihat detail Coffee Latte">
+                </a>
+            </div>
+            <div class="menuCard">
+                <img src="../assets/menu/waffle.png" alt="Coffee Latte">
+                <div class="infoMenu">
+                    <h3>Coffee Latte</h3>
+                    <p>Kopi Latte Lembut Dimulut Dengan Aroma Kopi Robusta.</p>
+                    <div class="menuBottom">
+                        <h4>Rp 15.000</h4>
+                        <button class="btnCart" type="button">
+                            <i class="bi bi-basket"></i> <span>Pesan</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Link untuk seluruh card -->
+                <a href="detail-menu.html" class="cardLink" aria-label="Lihat detail Coffee Latte">
+                </a>
+            </div>
+            <div class="menuCard">
+                <img src="../assets/menu/ice.png" alt="Coffee Latte">
+                <div class="infoMenu">
+                    <h3>Coffee Latte</h3>
+                    <p>Kopi Latte Lembut Dimulut Dengan Aroma Kopi Robusta.</p>
+                    <div class="menuBottom">
+                        <h4>Rp 15.000</h4>
+                        <button class="btnCart" type="button">
+                            <i class="bi bi-basket"></i> <span>Pesan</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Link untuk seluruh card -->
+                <a href="detail-menu.html" class="cardLink" aria-label="Lihat detail Coffee Latte">
+                </a>
+            </div>
+            <div class="menuCard">
+                <img src="../assets/menu/waffle.png" alt="Coffee Latte">
+                <div class="infoMenu">
+                    <h3>Coffee Latte</h3>
+                    <p>Kopi Latte Lembut Dimulut Dengan Aroma Kopi Robusta.</p>
+                    <div class="menuBottom">
+                        <h4>Rp 15.000</h4>
+                        <button class="btnCart" type="button">
+                            <i class="bi bi-basket"></i> <span>Pesan</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Link untuk seluruh card -->
+                <a href="detail-menu.html" class="cardLink" aria-label="Lihat detail Coffee Latte">
+                </a>
+            </div>
+            <div class="menuCard">
+                <img src="../assets/menu/ice.png" alt="Coffee Latte">
+                <div class="infoMenu">
+                    <h3>Coffee Latte</h3>
+                    <p>Kopi Latte Lembut Dimulut Dengan Aroma Kopi Robusta.</p>
+                    <div class="menuBottom">
+                        <h4>Rp 15.000</h4>
+                        <button class="btnCart" type="button">
+                            <i class="bi bi-basket"></i> <span>Pesan</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Link untuk seluruh card -->
+                <a href="detail-menu.html" class="cardLink" aria-label="Lihat detail Coffee Latte">
+                </a>
+            </div>
+            <div class="menuCard">
+                <img src="../assets/menu/waffle.png" alt="Coffee Latte">
+                <div class="infoMenu">
+                    <h3>Coffee Latte</h3>
+                    <p>Kopi Latte Lembut Dimulut Dengan Aroma Kopi Robusta.</p>
+                    <div class="menuBottom">
+                        <h4>Rp 15.000</h4>
+                        <button class="btnCart" type="button">
+                            <i class="bi bi-basket"></i> <span>Pesan</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Link untuk seluruh card -->
+                <a href="detail-menu.html" class="cardLink" aria-label="Lihat detail Coffee Latte">
+                </a>
+            </div>
+            <div class="menuCard">
+                <img src="../assets/menu/ice.png" alt="Coffee Latte">
+                <div class="infoMenu">
+                    <h3>Coffee Latte</h3>
+                    <p>Kopi Latte Lembut Dimulut Dengan Aroma Kopi Robusta.</p>
+                    <div class="menuBottom">
+                        <h4>Rp 15.000</h4>
+                        <button class="btnCart" type="button">
+                            <i class="bi bi-basket"></i> <span>Pesan</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Link untuk seluruh card -->
+                <a href="detail-menu.html" class="cardLink" aria-label="Lihat detail Coffee Latte">
+                </a>
+            </div>
+            <div class="menuCard">
+                <img src="../assets/menu/waffle.png" alt="Coffee Latte">
+                <div class="infoMenu">
+                    <h3>Coffee Latte</h3>
+                    <p>Kopi Latte Lembut Dimulut Dengan Aroma Kopi Robusta.</p>
+                    <div class="menuBottom">
+                        <h4>Rp 15.000</h4>
+                        <button class="btnCart" type="button">
+                            <i class="bi bi-basket"></i> <span>Pesan</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Link untuk seluruh card -->
+                <a href="detail-menu.html" class="cardLink" aria-label="Lihat detail Coffee Latte">
+                </a>
+            </div>
+            <div class="menuCard">
+                <img src="../assets/menu/ice.png" alt="Coffee Latte">
+                <div class="infoMenu">
+                    <h3>Coffee Latte</h3>
+                    <p>Kopi Latte Lembut Dimulut Dengan Aroma Kopi Robusta.</p>
+                    <div class="menuBottom">
+                        <h4>Rp 15.000</h4>
+                        <button class="btnCart" type="button">
+                            <i class="bi bi-basket"></i> <span>Pesan</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Link untuk seluruh card -->
+                <a href="detail-menu.html" class="cardLink" aria-label="Lihat detail Coffee Latte">
+                </a>
+            </div>
+            <div class="menuCard">
+                <img src="../assets/menu/waffle.png" alt="Coffee Latte">
+                <div class="infoMenu">
+                    <h3>Coffee Latte</h3>
+                    <p>Kopi Latte Lembut Dimulut Dengan Aroma Kopi Robusta.</p>
+                    <div class="menuBottom">
+                        <h4>Rp 15.000</h4>
+                        <button class="btnCart" type="button">
+                            <i class="bi bi-basket"></i> <span>Pesan</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Link untuk seluruh card -->
+                <a href="detail-menu.html" class="cardLink" aria-label="Lihat detail Coffee Latte">
+                </a>
+            </div>
+
         </section>
     </main>
 
     <!-- footer section -->
-    <footer id="footerSection">
+    <footer id="footerSection" class="footerSection">
         <div class="footerTop">
-            <div>
+            <div class="title">
                 <h2>SavorBrise.</h2>
                 <p>BRISE Polije adalah fasilitas modern terintegrasi milik Politeknik Negeri Jember yang
                     menggabungkan konsep kafe estetik, tempat nugas (coworking), dan layanan cuci kendaraan (car
                     wash) dalam satu lokasi.</p>
             </div>
-            <div>
+            <div class="menuFooter">
                 <h3>Navigasi</h3>
-                <a href="Index.html">Beranda</a>
+                <a href="../Index.html">Beranda</a>
                 <a href="Tentang.html">Tentang</a>
                 <a href="Menu.html">Menu</a>
                 <a href="Kontak.html">Kontak</a>
             </div>
-            <div>
+            <div class="menuFooter">
                 <h3>Kategori</h3>
                 <a href="Menu.html">Caffee</a>
                 <a href="Menu.html">Non-Caffee</a>
@@ -145,28 +367,38 @@
                 <a href="Menu.html">Snacks</a>
                 <a href="Menu.html">Main Course</a>
             </div>
-            <div>
+            <div class="menuFooter">
                 <h3>Kontak</h3>
-                <a href="Kontak.html"><i class="bi bi-geo-alt"></i>Jl. Mastrip, Sumbersari, Jember</a>
-                <a href="Kontak.html"><i class="bi bi-envelope"></i>Brise@gmail.com</a>
-                <a href="Kontak.html"><i class="bi bi-telephone"></i>+62 851-5194-7909</a>
-                <a href="Kontak.html"><i class="bi bi-instagram"></i>@thisisbrise</a>
-                <a href="Kontak.html"><i class="bi bi-tiktok"></i>@thisisbrise</a>
-                <a href="Kontak.html"><i class="bi bi-clock"></i>Kamis, 08.00 - 21.00</a>
+                <a href="https://www.google.com/maps/search/?api=1&query=Jl.+Mastrip,+Sumbersari,+Jember"
+                    target="_blank" rel="noopener noreferrer"><i class="bi bi-geo-alt"></i><span>Jl. Mastrip,
+                        Sumbersari, Jember</span></a>
+                <a href="mailto:Brise@gmail.com"><i class="bi bi-envelope"></i><span>Brise@gmail.com</span></a>
+                <a href="tel:+6285151947909"><i class="bi bi-telephone"></i><span>+62 851-5194-7909</span></a>
+                <a href="https://www.instagram.com/thisisbrise/" target="_blank" rel="noopener noreferrer"><i
+                        class="bi bi-instagram"></i> <span>@thisisbrise</span> </a>
+                <a href="https://www.tiktok.com/@thisisbrise" target="_blank" rel="noopener noreferrer"><i
+                        class="bi bi-tiktok"></i><span>@thisisbrise</span></a>
+                <a href="Kontak.html"><i class="bi bi-clock"></i><span>Kamis, 08.00 - 21.00</span></a>
             </div>
-            <div>
+            <div class="menuFooter">
                 <h3>Pencarian Cepat</h3>
-                <div class="search-box">
-                    <input type="search" placeholder="Cari menu...">
-                    <button type="submit"><i class="bi bi-search"></i></button>
-                </div>
+
+                <form class="search-box" action="Menu.html" method="GET">
+                    <input type="search" name="search" placeholder="Cari menu...">
+                    <button type="submit">
+                        <i class="bi bi-search"></i>
+                    </button>
+                </form>
             </div>
         </div>
-        <div id="footerBottom">
-            <p>Design By Bakso Neon</p>
+        <div id="footerBottom" class="footerBottom">
+            <hr>
+            <h2>Design By <span>Bakso Neon</span></h2>
         </div>
     </footer>
 
+
+    <script src="../js/navbar.js"></script>
 </body>
 
 </html>

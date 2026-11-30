@@ -19,7 +19,7 @@
 
     <!-- navbar -->
     <header id="navbarSection" class="navbarSection">
-        <div class="logo"><a href="">SavorBrise.</a></div>
+        <div class="logo"><a href="Index.html">SavorBrise.</a></div>
 
         <ul class="menu">
             <li><a href="Index.html">Beranda</a></li>
@@ -46,8 +46,8 @@
                 ingin dikenang.</p>
 
             <div class="btn">
-                <a class="btnWhite" href="menu">Shop Now</a>
-                <a class="btnTrans" href="#">Lihat Selanjutnya</a>
+                <a class="btnWhite" href="pages/Menu.html">Shop Now</a>
+                <a class="btnTrans" href="#menuUnggulan">Lihat Selanjutnya</a>
             </div>
 
             <div class="blur"></div>
@@ -56,47 +56,50 @@
         <!-- search dan kataloh menu section -->
         <section id="katalogSection" class="katalogSection">
             <!-- search -->
-            <form class="searchBox">
+            <form class="searchBox" action="pages/Menu.html" method="GET">
                 <i class="bi bi-search"></i>
                 <input type="search" placeholder="Telusuri Menu...">
+                <button type="submit">
+                    Cari
+                </button>
             </form>
 
             <!-- katalog -->
             <div id="kategoriMenu" class="kategoriMenu">
-                <div class="kategoriCard">
+                <a href="pages/Menu.html" class="kategoriCard">
                     <img src="assets/kategori/coffee.svg" alt="Coffee">
                     <h3>Coffee</h3>
-                </div>
+                </a>
 
-                <div class="kategoriCard">
+                <a href="pages/Menu.html" class="kategoriCard">
                     <img src="assets/kategori/non-coffee.svg" alt="">
                     <h3>Non-Coffee</h3>
-                </div>
+                </a>
 
-                <div class="kategoriCard">
+                <a href="pages/Menu.html" class="kategoriCard">
                     <img src="assets/kategori/bakery.svg" alt="">
                     <h3>Bakery</h3>
-                </div>
+                </a>
 
-                <div class="kategoriCard">
+                <a href="pages/Menu.html" class="kategoriCard">
                     <img src="assets/kategori/dessert.svg" alt="">
                     <h3>Dessert</h3>
-                </div>
+                </a>
 
-                <div class="kategoriCard">
+                <a href="pages/Menu.html" class="kategoriCard">
                     <img src="assets/kategori/sandwich.svg" alt="">
                     <h3>Sandwich</h3>
-                </div>
+                </a>
 
-                <div class="kategoriCard">
+                <a href="pages/Menu.html" class="kategoriCard">
                     <img src="assets/kategori/snack.svg" alt="">
                     <h3>Snacks</h3>
-                </div>
+                </a>
 
-                <div class="kategoriCard">
+                <a href="pages/Menu.html" class="kategoriCard">
                     <img src="assets/kategori/main-course.svg" alt="">
                     <h3>Main Course</h3>
-                </div>
+                </a>
             </div>
         </section>
 
@@ -104,7 +107,7 @@
         <section id="menuSection" class="menuSection">
             <div class="menuPageTittle">
                 <h2>Menu Unggulan</h2>
-                <a href="menu">Lihat Lainnya <i class="bi bi-arrow-right"></i></a>
+                <a href="pages/Menu.html">Lihat Lainnya <i class="bi bi-arrow-right"></i></a>
             </div>
 
             <div id="menuUnggulan" class="menuUnggulan">
@@ -240,7 +243,8 @@
             </div>
 
             <div class="info">
-                <h3>SavorBrise. - Nikmati Setiap <span style="color: var(--mocha-color);">Rasa</span>, Ciptakan <span style="color: var(--beige-color);">Cerita</span>.</h3>
+                <h3>SavorBrise. - Nikmati Setiap <span style="color: var(--mocha-color);">Rasa</span>, Ciptakan <span
+                        style="color: var(--beige-color);">Cerita</span>.</h3>
                 <h2>Tentang Kami</h2>
                 <p>SavorBrise hadir sebagai tempat untuk menikmati setiap rasa dan momen berharga. Dengan menu pilihan,
                     bahan berkualitas, suasana nyaman, serta pelayanan ramah, kami berkomitmen menghadirkan pengalaman
@@ -270,7 +274,7 @@
                         <h5>Fasilitas Tersedia</h5>
                     </div>
                 </div>
-                <a href="">Selengkapnya</a>
+                <a href="pages/Tentang.html">Selengkapnya</a>
             </div>
 
         </section>
@@ -288,35 +292,42 @@
             <div class="menuFooter">
                 <h3>Navigasi</h3>
                 <a href="Index.html">Beranda</a>
-                <a href="Tentang.html">Tentang</a>
-                <a href="Menu.html">Menu</a>
-                <a href="Kontak.html">Kontak</a>
+                <a href="pages/Tentang.html">Tentang</a>
+                <a href="pages/Menu.html">Menu</a>
+                <a href="pages/Kontak.html">Kontak</a>
             </div>
             <div class="menuFooter">
                 <h3>Kategori</h3>
-                <a href="Menu.html">Caffee</a>
-                <a href="Menu.html">Non-Caffee</a>
-                <a href="Menu.html">Bakery</a>
-                <a href="Menu.html">Dessert</a>
-                <a href="Menu.html">Sandwich</a>
-                <a href="Menu.html">Snacks</a>
-                <a href="Menu.html">Main Course</a>
+                <a href="pages/Menu.html">Caffee</a>
+                <a href="pages/Menu.html">Non-Caffee</a>
+                <a href="pages/Menu.html">Bakery</a>
+                <a href="pages/Menu.html">Dessert</a>
+                <a href="pages/Menu.html">Sandwich</a>
+                <a href="pages/Menu.html">Snacks</a>
+                <a href="pages/Menu.html">Main Course</a>
             </div>
             <div class="menuFooter">
                 <h3>Kontak</h3>
-                <a href="Kontak.html"><i class="bi bi-geo-alt"></i><span>Jl. Mastrip, Sumbersari, Jember</></a>
-                <a href="Kontak.html"><i class="bi bi-envelope"></i><span>Brise@gmail.com</span></a>
-                <a href="Kontak.html"><i class="bi bi-telephone"></i><span>+62 851-5194-7909</span></a>
-                <a href="Kontak.html"><i class="bi bi-instagram"></i><span>@thisisbrise</span></a>
-                <a href="Kontak.html"><i class="bi bi-tiktok"></i><span>@thisisbrise</span></a>
-                <a href="Kontak.html"><i class="bi bi-clock"></i><span>Kamis, 08.00 - 21.00</span></a>
+                <a href="https://www.google.com/maps/search/?api=1&query=Jl.+Mastrip,+Sumbersari,+Jember"
+                    target="_blank" rel="noopener noreferrer"><i class="bi bi-geo-alt"></i><span>Jl. Mastrip,
+                        Sumbersari, Jember</span></a>
+                <a href="mailto:Brise@gmail.com"><i class="bi bi-envelope"></i><span>Brise@gmail.com</span></a>
+                <a href="tel:+6285151947909"><i class="bi bi-telephone"></i><span>+62 851-5194-7909</span></a>
+                <a href="https://www.instagram.com/thisisbrise/" target="_blank" rel="noopener noreferrer"><i
+                        class="bi bi-instagram"></i> <span>@thisisbrise</span> </a>
+                <a href="https://www.tiktok.com/@thisisbrise" target="_blank" rel="noopener noreferrer"><i
+                        class="bi bi-tiktok"></i><span>@thisisbrise</span></a>
+                <a href="pages/Kontak.html"><i class="bi bi-clock"></i><span>Kamis, 08.00 - 21.00</span></a>
             </div>
             <div class="menuFooter">
                 <h3>Pencarian Cepat</h3>
-                <div class="search-box">
-                    <input type="search" placeholder="Cari menu...">
-                    <button type="submit"><i class="bi bi-search"></i></button>
-                </div>
+
+                <form class="search-box" action="pages/Menu.html" method="GET">
+                    <input type="search" name="search" placeholder="Cari menu...">
+                    <button type="submit">
+                        <i class="bi bi-search"></i>
+                    </button>
+                </form>
             </div>
         </div>
         <div id="footerBottom" class="footerBottom">
