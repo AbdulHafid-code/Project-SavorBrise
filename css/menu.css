@@ -182,7 +182,7 @@ body {
     border: 2px solid var(--exspreso-color);
     box-shadow: 4px 4px 10px #00000045;
     height: fit-content;
-    width: 270px;
+    width: 100%;
 }
 
 .daftarMenu .menuCard img {
