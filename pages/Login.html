@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Masuk & Daftar - SavorBrise.</title>
+    
+    <link rel="stylesheet" href="../css/Login.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Elemen Dekorasi Daun (Opsional, diatur posisinya via CSS) -->
+    <img src="assets/leaf-1.png" alt="" class="decor-leaf leaf-top-left">
+    <img src="assets/leaf-2.png" alt="" class="decor-leaf leaf-top-right">
+    <img src="assets/leaf-3.png" alt="" class="decor-leaf leaf-center">
+    <img src="assets/leaf-4.png" alt="" class="decor-leaf leaf-bottom-left">
+
+    <!-- Header / Navbar -->
+    <header>
+            <h1 style="text-align: center; color:  #9E734B;">SavorBrise.</h1>
+    </header>
+
+    <!-- Konten Utama (Dua Kartu: Masuk & Daftar) -->
+    <main class="auth-container">
+        
+        <!-- Kartu Kiri: Masuk Ke Akun -->
+        <section class="auth-card login-card">
+            <h2>Masuk Ke Akun</h2>
+
+            <form action="#" method="POST" class="auth-form">
+                <div class="form-group">
+                    <label for="login-email">Email atau Nomor HP</label>
+                    <input type="text" id="login-email" name="email" placeholder="Masukkan Email" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="login-password">password</label>
+                    <input type="password" id="login-password" name="password" placeholder="Masukkan password" required>
+                    <div class="forgot-password">
+                        <a href="#">Lupa password?</a>
+                    </div>
+                </div>
+
+                <button type="submit" class="btn-primary">Masuk</button>
+            </form>
+
+            <div class="divider">
+                <span>atau</span>
+            </div>
+
+            <div class="social-login">
+                <button type="button" class="btn-social">
+                    <img src="../assets/PropertiLogin/Applelogo.png" alt="Apple Logo" class="social-icon">
+                    <span>Lanjut dengan Apple</span>
+                </button>
+                <button type="button" class="btn-social">
+                    <img src="../assets/PropertiLogin/Googlelogo.png" alt="Google Logo" class="social-icon">
+                    <span>Lanjut dengan google</span>
+                </button>
+            </div>
+
+            <p class="auth-switch">
+                Belum punya akun? <a href="../pages/Login2.html">Daftar di sini</a>
+            </p>
+        </section>
+
+        <!--
