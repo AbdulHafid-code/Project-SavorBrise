@@ -242,6 +242,7 @@ body {
     pointer-events: auto;
     align-self: center;
     padding: 8px 90px;
+    width: 100%;
     display: flex;
     justify-content: center;
     align-items: center;
