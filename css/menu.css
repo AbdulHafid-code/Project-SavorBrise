@@ -62,6 +62,24 @@ body {
     z-index: 1;
 }
 
+@media screen and (max-width: 768px){
+    .menuSection{
+        padding: 200px 25px;
+        background-position: 50% center;
+    }
+
+    .menuSection h1{
+        text-align: center;
+        font-size: 40px;
+        line-height: 42px;
+    }
+
+    .menuSection h3{
+        text-align: center;
+        font-size: 12px;
+    }
+}
+
 /* ============================================= Kategori section ==================================== */
 .katalogSection{
     display: flex;
@@ -70,7 +88,7 @@ body {
     gap: 30px;
 }
 
-.searchBox {
+.katalogSection .searchBox {
     display: flex;
     align-items: center;
     gap: 30px;
@@ -82,65 +100,60 @@ body {
     border-radius: 15px;
 }
 
-.searchBox i {
+.katalogSection .searchBox i {
     font-size: 20px;
     color: var(--cream-color);
 }
 
-.searchBox input {
+.katalogSection .searchBox input {
     width: 100%;
     background: transparent;
     border: none;
     outline: none;
-
-    font-family: var(--main-font);
     font-size: 15px;
     color: var(--cream-color);
 }
 
-.searchBox input::placeholder {
+.katalogSection .searchBox input::placeholder {
     color: #888;
 }
 
-
-.searchBox button {
+.katalogSection .searchBox button {
     display: none;
     padding: 6px 25px;
     border: none;
     border-radius: 8px;
-
     background: var(--beige-color);
     color: var(--exspreso-color);
-
-    font-family: var(--main-font);
     font-size: 12px;
     font-weight: 600;
-
     cursor: pointer;
     transition: .3s ease;
 }
 
-.searchBox button:hover {
+.katalogSection .searchBox button:hover {
     background: var(--cream-color);
 }
 
 /* Button muncul ketika input tidak kosong */
-.searchBox input:not(:placeholder-shown) ~ button {
+.katalogSection .searchBox input:not(:placeholder-shown) ~ button {
     display: block;
 }
 
-.kategoriMenu{
+.katalogSection .kategoriMenu{
     display: flex;
     justify-content: space-between;
+    gap: 10px;
     width: 100%;
 }
 
-.kategoriMenu .kategoriCard{
+.katalogSection .kategoriMenu .kategoriCard{
     display: flex;
     flex-direction: column;
     align-items: center;
     justify-content: center;
     background: var(--beige-color);
+    color: var(--exspreso-color);
     border-radius: 10px;
     width: 140px;
     height: 140px;
@@ -148,27 +161,59 @@ body {
     transition: all .3s ease;
 }
 
-.kategoriMenu .kategoriCard:hover{
+.katalogSection .kategoriMenu .kategoriCard:hover{
     transform: scale(1.05);
     background: var(--cream-color);
 }
 
-.kategoriMenu .kategoriCard img{
+.katalogSection .kategoriMenu .kategoriCard img{
     width: 70%;
     height: 70%;
 }
-.kategoriMenu .kategoriCard h3{
+.katalogSection .kategoriMenu .kategoriCard h3{
     font-size: 15px;
     font-weight: 500;
 }
 
+@media screen and (max-width: 768px) {
+
+    .katalogSection {
+        padding: 25px;
+        gap: 20px;
+    }
+
+    .katalogSection .kategoriMenu {
+        display: flex;
+        gap: 10px;
+        overflow-x: auto;
+        padding: 5px 25px;
+        width: calc(100% + 50px);
+        margin-left: -25px;
+    }
+
+    .katalogSection .kategoriMenu .kategoriCard {
+        /* width: 90px; */
+        height: 90px;
+        min-width: 90px;
+        /* flex-shrink: 0; */
+        padding: 5px;
+    }
+
+    .katalogSection .kategoriMenu .kategoriCard h3 {
+        font-size: 10px;
+        font-weight: 500;
+    }
+}
+
 
 /* ====================================== Daftar Menu Section ========================================= */
-.daftarMenu{
+.daftarMenu {
     display: grid;
-    grid-template-columns: repeat(4, 1fr) ;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
     gap: 10px;
-    padding: 80px 80px;
+    padding: 80px;
+    width: 100%;
+    box-sizing: border-box;
 }
 
 
@@ -183,6 +228,15 @@ body {
     box-shadow: 4px 4px 10px #00000045;
     height: fit-content;
     width: 100%;
+    height: 400px;
+    box-shadow: 2px 2px 10px #00000045;     
+    transform: translateY(1px);
+    transition: all .5s ease;
+}
+
+.daftarMenu .menuCard:hover{
+    box-shadow: 4px 4px 10px #00000045;
+    transform: translateY(-2.5px);
 }
 
 .daftarMenu .menuCard img {
@@ -213,14 +267,18 @@ body {
 }
 
 .daftarMenu .menuCard .infoMenu h3{
-    font-size: 22px;
+    font-size: 18px;
     font-weight: 600;
 }
-.daftarMenu .menuCard .infoMenu p{
+.daftarMenu .menuCard .infoMenu p {
     font-size: 12px;
     font-weight: 400;
     opacity: 70%;
     text-align: justify;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+    overflow: hidden;
 }
 
 .daftarMenu .menuCard .infoMenu .menuBottom {
@@ -254,4 +312,38 @@ body {
     font-weight: 600;
     cursor: pointer;
     color: var(--exspreso-color);
+}
+
+@media screen and (max-width: 768px) {
+    .daftarMenu {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        padding: 25px;
+    }
+
+    .daftarMenu .menuCard{
+        height: fit-content;
+        width: 100%;
+        height: 100%;
+    }
+
+    .daftarMenu .menuCard img {
+        width: 100%;
+        height: 140px;
+        object-fit: contain;
+        object-position: center;
+        border-radius: 3px 3px 0 0;
+        display: block;
+    }
+
+    .daftarMenu .menuCard .infoMenu h3 {
+        font-size: 14px;
+    }
+    .daftarMenu .menuCard .infoMenu p {
+        font-size: 10px;
+    }
+
+    .daftarMenu .menuCard .infoMenu .menuBottom .btnCart {
+        padding: 8px 30%;
+    }
 }
