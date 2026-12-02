@@ -87,10 +87,8 @@
     display: flex;
     align-items: center;
     gap: 10px;
-
     width: 220px;
     padding: 8px 10px;
-
     border: 1.5px solid var(--cream-color);
     border-radius: 10px;
 }
@@ -132,4 +130,38 @@
 
 .footerSection .footerTop .menuFooter .search-box button:hover{
     background: var(--cream-color);
+}
+
+
+@media screen and (max-width: 768px){
+    .footerSection{
+        padding: 25px;
+    }
+
+    .footerSection .footerTop{
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .footerSection .footerTop .title{
+        display: block;
+        width: 100%;
+    }
+
+    .footerSection .footerTop .title h2{
+        margin-bottom: 10px;
+        color: var(--cream-color);
+        font-weight: bold;
+        font-size: 30px;
+    }
+    .footerSection .footerTop .title p{
+        text-align: justify;
+        color: var(--cream-color);
+        opacity: 50%;
+        font-weight: 400;
+        font-size: 13px;
+    }
+    .footerSection .footerTop .menuFooter .search-box{
+        width: 100%;
+    }
 }

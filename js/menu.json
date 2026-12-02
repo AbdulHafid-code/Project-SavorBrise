@@ -1,0 +1,1172 @@
+[
+    {
+      "id": 1,
+      "nama": "Americano",
+      "deskripsi": "Kopi hitam dengan rasa kuat dan karakter yang khas.",
+      "harga": 14000,
+      "img": "../assets/menu/americano.png",
+      "kategori": "Coffee Series",
+      "jumlahLike": 60,
+      "stok": 21
+    },
+    {
+      "id": 2,
+      "nama": "Avocado Latte",
+      "deskripsi": "Minuman latte dengan perpaduan espresso, susu, dan sentuhan rasa avocado.",
+      "harga": 21000,
+      "img": "../assets/menu/avocado-latte.png",
+      "kategori": "Coffee Series",
+      "jumlahLike": 196,
+      "stok": 4
+    },
+    {
+      "id": 3,
+      "nama": "Brown Sugar Latte",
+      "deskripsi": "Minuman latte dengan perpaduan espresso, susu, dan sentuhan rasa brown sugar.",
+      "harga": 21000,
+      "img": "../assets/menu/brown-sugar-latte.png",
+      "kategori": "Coffee Series",
+      "jumlahLike": 114,
+      "stok": 1
+    },
+    {
+      "id": 4,
+      "nama": "Butterscotch Latte Ice / Hot",
+      "deskripsi": "Minuman latte dengan perpaduan espresso, susu, dan sentuhan rasa butterscotch  ice / hot.",
+      "harga": 21000,
+      "img": "../assets/menu/butterscotch-latte-ice-hot.png",
+      "kategori": "Coffee Series",
+      "jumlahLike": 140,
+      "stok": 24
+    },
+    {
+      "id": 5,
+      "nama": "Caffe Latte",
+      "deskripsi": "Minuman latte dengan perpaduan espresso, susu, dan sentuhan rasa caffe.",
+      "harga": 19000,
+      "img": "../assets/menu/caffe-latte.png",
+      "kategori": "Coffee Series",
+      "jumlahLike": 206,
+      "stok": 9
+    },
+    {
+      "id": 6,
+      "nama": "Capuccino",
+      "deskripsi": "Menu capuccino dengan cita rasa lezat, cocok dinikmati kapan saja.",
+      "harga": 19000,
+      "img": "../assets/menu/capuccino.png",
+      "kategori": "Coffee Series",
+      "jumlahLike": 223,
+      "stok": 8
+    },
+    {
+      "id": 7,
+      "nama": "Caramel Latte",
+      "deskripsi": "Minuman latte dengan perpaduan espresso, susu, dan sentuhan rasa caramel.",
+      "harga": 21000,
+      "img": "../assets/menu/caramel-latte.png",
+      "kategori": "Coffee Series",
+      "jumlahLike": 40,
+      "stok": 8
+    },
+    {
+      "id": 8,
+      "nama": "Coconut Latte Ice / Hot",
+      "deskripsi": "Minuman latte dengan perpaduan espresso, susu, dan sentuhan rasa coconut  ice / hot.",
+      "harga": 20000,
+      "img": "../assets/menu/coconut-latte-ice-hot.png",
+      "kategori": "Coffee Series",
+      "jumlahLike": 131,
+      "stok": 5
+    },
+    {
+      "id": 9,
+      "nama": "Coffee Tubruk",
+      "deskripsi": "Kopi dengan cita rasa khas dan aroma yang nikmat.",
+      "harga": 13000,
+      "img": "../assets/menu/coffee-tubruk.png",
+      "kategori": "Coffee Series",
+      "jumlahLike": 2,
+      "stok": 24
+    },
+    {
+      "id": 10,
+      "nama": "Hazelnut Latte Ice / Hot",
+      "deskripsi": "Minuman latte dengan perpaduan espresso, susu, dan sentuhan rasa hazelnut  ice / hot.",
+      "harga": 21000,
+      "img": "../assets/menu/hazelnut-latte-ice-hot.png",
+      "kategori": "Coffee Series",
+      "jumlahLike": 44,
+      "stok": 4
+    },
+    {
+      "id": 11,
+      "nama": "Pistachio Latte",
+      "deskripsi": "Minuman latte dengan perpaduan espresso, susu, dan sentuhan rasa pistachio.",
+      "harga": 23000,
+      "img": "../assets/menu/pistachio-latte.png",
+      "kategori": "Coffee Series",
+      "jumlahLike": 134,
+      "stok": 22
+    },
+    {
+      "id": 12,
+      "nama": "Tiramisu Latte",
+      "deskripsi": "Minuman latte dengan perpaduan espresso, susu, dan sentuhan rasa tiramisu.",
+      "harga": 21000,
+      "img": "../assets/menu/tiramisu-latte.png",
+      "kategori": "Coffee Series",
+      "jumlahLike": 183,
+      "stok": 24
+    },
+    {
+      "id": 13,
+      "nama": "Chocolate Caramel",
+      "deskripsi": "Minuman cokelat dengan cita rasa chocolate caramel yang lembut dan nikmat.",
+      "harga": 18000,
+      "img": "../assets/menu/chocolate-caramel.png",
+      "kategori": "Chocolate Series",
+      "jumlahLike": 206,
+      "stok": 18
+    },
+    {
+      "id": 14,
+      "nama": "Chocolate Hazelnut",
+      "deskripsi": "Minuman cokelat dengan cita rasa chocolate hazelnut yang lembut dan nikmat.",
+      "harga": 19000,
+      "img": "../assets/menu/chocolate-hazelnut.png",
+      "kategori": "Chocolate Series",
+      "jumlahLike": 187,
+      "stok": 3
+    },
+    {
+      "id": 15,
+      "nama": "Chocolate Tiramisu",
+      "deskripsi": "Minuman cokelat dengan cita rasa chocolate tiramisu yang lembut dan nikmat.",
+      "harga": 19000,
+      "img": "../assets/menu/chocolate-tiramisu.png",
+      "kategori": "Chocolate Series",
+      "jumlahLike": 50,
+      "stok": 19
+    },
+    {
+      "id": 16,
+      "nama": "Dark Chocolate",
+      "deskripsi": "Minuman cokelat dengan cita rasa dark chocolate yang lembut dan nikmat.",
+      "harga": 19000,
+      "img": "../assets/menu/dark-chocolate.png",
+      "kategori": "Chocolate Series",
+      "jumlahLike": 215,
+      "stok": 14
+    },
+    {
+      "id": 17,
+      "nama": "Milky Choco",
+      "deskripsi": "Minuman cokelat dengan cita rasa milky choco yang lembut dan nikmat.",
+      "harga": 17000,
+      "img": "../assets/menu/milky-choco.png",
+      "kategori": "Chocolate Series",
+      "jumlahLike": 36,
+      "stok": 2
+    },
+    {
+      "id": 18,
+      "nama": "Dark Choco Latte",
+      "deskripsi": "Minuman latte dengan perpaduan espresso, susu, dan sentuhan rasa dark choco.",
+      "harga": 21000,
+      "img": "../assets/menu/dark-choco-latte.png",
+      "kategori": "Milky Series",
+      "jumlahLike": 31,
+      "stok": 1
+    },
+    {
+      "id": 19,
+      "nama": "Milk Candylava",
+      "deskripsi": "Minuman susu creamy dengan perpaduan rasa milk candylava.",
+      "harga": 25000,
+      "img": "../assets/menu/milk-candylava.png",
+      "kategori": "Milky Series",
+      "jumlahLike": 87,
+      "stok": 3
+    },
+    {
+      "id": 20,
+      "nama": "Milky Berry",
+      "deskripsi": "Minuman susu creamy dengan perpaduan rasa milky berry.",
+      "harga": 18000,
+      "img": "../assets/menu/milky-berry.png",
+      "kategori": "Milky Series",
+      "jumlahLike": 235,
+      "stok": 7
+    },
+    {
+      "id": 21,
+      "nama": "Milky Mango",
+      "deskripsi": "Minuman susu creamy dengan perpaduan rasa milky mango.",
+      "harga": 16000,
+      "img": "../assets/menu/milky-mango.png",
+      "kategori": "Milky Series",
+      "jumlahLike": 143,
+      "stok": 8
+    },
+    {
+      "id": 22,
+      "nama": "Milky Matcha",
+      "deskripsi": "Minuman susu creamy dengan perpaduan rasa milky matcha.",
+      "harga": 17000,
+      "img": "../assets/menu/milky-matcha.png",
+      "kategori": "Milky Series",
+      "jumlahLike": 87,
+      "stok": 17
+    },
+    {
+      "id": 23,
+      "nama": "Milky Matcha Berry",
+      "deskripsi": "Minuman susu creamy dengan perpaduan rasa milky matcha berry.",
+      "harga": 21000,
+      "img": "../assets/menu/milky-matcha-berry.png",
+      "kategori": "Milky Series",
+      "jumlahLike": 4,
+      "stok": 20
+    },
+    {
+      "id": 24,
+      "nama": "Milky Red Velvet",
+      "deskripsi": "Minuman susu creamy dengan perpaduan rasa milky red velvet.",
+      "harga": 17000,
+      "img": "../assets/menu/milky-red-velvet.png",
+      "kategori": "Milky Series",
+      "jumlahLike": 24,
+      "stok": 1
+    },
+    {
+      "id": 25,
+      "nama": "Milky Taro",
+      "deskripsi": "Minuman susu creamy dengan perpaduan rasa milky taro.",
+      "harga": 17000,
+      "img": "../assets/menu/milky-taro.png",
+      "kategori": "Milky Series",
+      "jumlahLike": 229,
+      "stok": 18
+    },
+    {
+      "id": 26,
+      "nama": "Avocado Juice",
+      "deskripsi": "Minuman segar berbahan avocado.",
+      "harga": 15000,
+      "img": "../assets/menu/avocado-juice.png",
+      "kategori": "Juice Series",
+      "jumlahLike": 60,
+      "stok": 7
+    },
+    {
+      "id": 27,
+      "nama": "Es Batu",
+      "deskripsi": "Tambahan es batu untuk menyajikan minuman lebih dingin.",
+      "harga": 2000,
+      "img": "../assets/menu/es-batu.png",
+      "kategori": "Juice Series",
+      "jumlahLike": 108,
+      "stok": 23
+    },
+    {
+      "id": 28,
+      "nama": "Guava Juice",
+      "deskripsi": "Minuman segar berbahan guava.",
+      "harga": 15000,
+      "img": "../assets/menu/guava-juice.png",
+      "kategori": "Juice Series",
+      "jumlahLike": 230,
+      "stok": 21
+    },
+    {
+      "id": 29,
+      "nama": "Lemon Mango",
+      "deskripsi": "Menu lemon mango dengan cita rasa lezat, cocok dinikmati kapan saja.",
+      "harga": 20000,
+      "img": "../assets/menu/lemon-mango.png",
+      "kategori": "Juice Series",
+      "jumlahLike": 143,
+      "stok": 23
+    },
+    {
+      "id": 30,
+      "nama": "Mango Juice",
+      "deskripsi": "Minuman segar berbahan mango.",
+      "harga": 15000,
+      "img": "../assets/menu/mango-juice.png",
+      "kategori": "Juice Series",
+      "jumlahLike": 124,
+      "stok": 18
+    },
+    {
+      "id": 31,
+      "nama": "Mineral Water",
+      "deskripsi": "Air mineral untuk menemani hidangan.",
+      "harga": 5000,
+      "img": "../assets/menu/mineral-water.png",
+      "kategori": "Juice Series",
+      "jumlahLike": 79,
+      "stok": 14
+    },
+    {
+      "id": 32,
+      "nama": "Orange Juice",
+      "deskripsi": "Minuman segar berbahan orange.",
+      "harga": 15000,
+      "img": "../assets/menu/orange-juice.png",
+      "kategori": "Juice Series",
+      "jumlahLike": 71,
+      "stok": 8
+    },
+    {
+      "id": 33,
+      "nama": "Watermelon Juice",
+      "deskripsi": "Minuman segar berbahan watermelon.",
+      "harga": 15000,
+      "img": "../assets/menu/watermelon-juice.png",
+      "kategori": "Juice Series",
+      "jumlahLike": 236,
+      "stok": 15
+    },
+    {
+      "id": 34,
+      "nama": "Berry Fizz",
+      "deskripsi": "Minuman spesial yang segar dengan perpaduan rasa berry fizz.",
+      "harga": 22000,
+      "img": "../assets/menu/berry-fizz.png",
+      "kategori": "Signature Brise",
+      "jumlahLike": 104,
+      "stok": 19
+    },
+    {
+      "id": 35,
+      "nama": "Berrylicious",
+      "deskripsi": "Minuman spesial yang segar dengan perpaduan rasa berrylicious.",
+      "harga": 25000,
+      "img": "../assets/menu/berrylicious.png",
+      "kategori": "Signature Brise",
+      "jumlahLike": 88,
+      "stok": 9
+    },
+    {
+      "id": 36,
+      "nama": "Brisecof Fussion",
+      "deskripsi": "Minuman spesial yang segar dengan perpaduan rasa brisecof fussion.",
+      "harga": 25000,
+      "img": "../assets/menu/brisecof-fussion.png",
+      "kategori": "Signature Brise",
+      "jumlahLike": 145,
+      "stok": 1
+    },
+    {
+      "id": 37,
+      "nama": "Happy Soda",
+      "deskripsi": "Minuman spesial yang segar dengan perpaduan rasa happy soda.",
+      "harga": 17000,
+      "img": "../assets/menu/happy-soda.png",
+      "kategori": "Signature Brise",
+      "jumlahLike": 33,
+      "stok": 25
+    },
+    {
+      "id": 38,
+      "nama": "Magic Raincloud",
+      "deskripsi": "Minuman spesial yang segar dengan perpaduan rasa magic raincloud.",
+      "harga": 22000,
+      "img": "../assets/menu/magic-raincloud.png",
+      "kategori": "Signature Brise",
+      "jumlahLike": 100,
+      "stok": 6
+    },
+    {
+      "id": 39,
+      "nama": "Ocean Blue",
+      "deskripsi": "Minuman spesial yang segar dengan perpaduan rasa ocean blue.",
+      "harga": 17000,
+      "img": "../assets/menu/ocean-blue.png",
+      "kategori": "Signature Brise",
+      "jumlahLike": 148,
+      "stok": 23
+    },
+    {
+      "id": 40,
+      "nama": "Purple Mango",
+      "deskripsi": "Minuman spesial yang segar dengan perpaduan rasa purple mango.",
+      "harga": 21000,
+      "img": "../assets/menu/purple-mango.png",
+      "kategori": "Signature Brise",
+      "jumlahLike": 218,
+      "stok": 14
+    },
+    {
+      "id": 41,
+      "nama": "Salted Caramel Brise",
+      "deskripsi": "Minuman spesial yang segar dengan perpaduan rasa salted caramel brise.",
+      "harga": 23000,
+      "img": "../assets/menu/salted-caramel-brise.png",
+      "kategori": "Signature Brise",
+      "jumlahLike": 194,
+      "stok": 11
+    },
+    {
+      "id": 42,
+      "nama": "Summer Brise.",
+      "deskripsi": "Minuman spesial yang segar dengan perpaduan rasa summer brise..",
+      "harga": 20000,
+      "img": "../assets/menu/summer-brise.png",
+      "kategori": "Signature Brise",
+      "jumlahLike": 65,
+      "stok": 9
+    },
+    {
+      "id": 43,
+      "nama": "Tropical Fizz",
+      "deskripsi": "Minuman spesial yang segar dengan perpaduan rasa tropical fizz.",
+      "harga": 25000,
+      "img": "../assets/menu/tropical-fizz.png",
+      "kategori": "Signature Brise",
+      "jumlahLike": 238,
+      "stok": 5
+    },
+    {
+      "id": 44,
+      "nama": "Creamy Thaitea",
+      "deskripsi": "Teh dengan rasa creamy thaitea yang menyegarkan.",
+      "harga": 20000,
+      "img": "../assets/menu/creamy-thaitea.png",
+      "kategori": "Tea Series",
+      "jumlahLike": 181,
+      "stok": 7
+    },
+    {
+      "id": 45,
+      "nama": "Lemon Tea",
+      "deskripsi": "Teh dengan rasa lemon tea yang menyegarkan.",
+      "harga": 13000,
+      "img": "../assets/menu/lemon-tea.png",
+      "kategori": "Tea Series",
+      "jumlahLike": 170,
+      "stok": 25
+    },
+    {
+      "id": 46,
+      "nama": "Lychee Tea",
+      "deskripsi": "Teh dengan rasa lychee tea yang menyegarkan.",
+      "harga": 16000,
+      "img": "../assets/menu/lychee-tea.png",
+      "kategori": "Tea Series",
+      "jumlahLike": 237,
+      "stok": 11
+    },
+    {
+      "id": 47,
+      "nama": "Original Tea",
+      "deskripsi": "Teh dengan rasa original tea yang menyegarkan.",
+      "harga": 10000,
+      "img": "../assets/menu/original-tea.png",
+      "kategori": "Tea Series",
+      "jumlahLike": 26,
+      "stok": 4
+    },
+    {
+      "id": 48,
+      "nama": "Thai Tea",
+      "deskripsi": "Teh dengan rasa thai tea yang menyegarkan.",
+      "harga": 15000,
+      "img": "../assets/menu/thai-tea.png",
+      "kategori": "Tea Series",
+      "jumlahLike": 235,
+      "stok": 3
+    },
+    {
+      "id": 49,
+      "nama": "Chicken Wings Mayo",
+      "deskripsi": "Sayap ayam gurih dengan sajian chicken wings mayo.",
+      "harga": 25000,
+      "img": "../assets/menu/chicken-wings-mayo.png",
+      "kategori": "Snacks",
+      "jumlahLike": 56,
+      "stok": 13
+    },
+    {
+      "id": 50,
+      "nama": "Mix Platter",
+      "deskripsi": "Minuman latte dengan perpaduan espresso, susu, dan sentuhan rasa mix platter.",
+      "harga": 25000,
+      "img": "../assets/menu/mix-platter.png",
+      "kategori": "Snacks",
+      "jumlahLike": 8,
+      "stok": 4
+    },
+    {
+      "id": 51,
+      "nama": "Snack Cireng",
+      "deskripsi": "Camilan cireng dengan tekstur kenyal dan gurih.",
+      "harga": 10000,
+      "img": "../assets/menu/snack-cireng.png",
+      "kategori": "Snacks",
+      "jumlahLike": 242,
+      "stok": 12
+    },
+    {
+      "id": 52,
+      "nama": "Snack French Fries",
+      "deskripsi": "Kentang goreng renyah sebagai camilan.",
+      "harga": 15000,
+      "img": "../assets/menu/snack-french-fries.png",
+      "kategori": "Snacks",
+      "jumlahLike": 71,
+      "stok": 12
+    },
+    {
+      "id": 53,
+      "nama": "Snack Nugget",
+      "deskripsi": "Nugget ayam gurih dengan tekstur renyah di luar.",
+      "harga": 12000,
+      "img": "../assets/menu/snack-nugget.png",
+      "kategori": "Snacks",
+      "jumlahLike": 112,
+      "stok": 20
+    },
+    {
+      "id": 54,
+      "nama": "Spicy Chicken Wings",
+      "deskripsi": "Sayap ayam gurih dengan sajian spicy chicken wings.",
+      "harga": 26000,
+      "img": "../assets/menu/spicy-chicken-wings.png",
+      "kategori": "Snacks",
+      "jumlahLike": 119,
+      "stok": 9
+    },
+    {
+      "id": 55,
+      "nama": "Caramel Milky Donat",
+      "deskripsi": "Minuman susu creamy dengan perpaduan rasa caramel milky donat.",
+      "harga": 14000,
+      "img": "../assets/menu/caramel-milky-donat.png",
+      "kategori": "Donuts Series",
+      "jumlahLike": 55,
+      "stok": 2
+    },
+    {
+      "id": 56,
+      "nama": "Choco Berry Crispy Donat",
+      "deskripsi": "Minuman cokelat dengan cita rasa choco berry crispy donat yang lembut dan nikmat.",
+      "harga": 15000,
+      "img": "../assets/menu/choco-berry-crispy-donat.png",
+      "kategori": "Donuts Series",
+      "jumlahLike": 60,
+      "stok": 24
+    },
+    {
+      "id": 57,
+      "nama": "Classic Donat",
+      "deskripsi": "Donat lembut dengan topping dan rasa classic donat.",
+      "harga": 13000,
+      "img": "../assets/menu/classic-donat.png",
+      "kategori": "Donuts Series",
+      "jumlahLike": 154,
+      "stok": 15
+    },
+    {
+      "id": 58,
+      "nama": "Classic Snowy Donat",
+      "deskripsi": "Donat lembut dengan topping dan rasa classic snowy donat.",
+      "harga": 12000,
+      "img": "../assets/menu/classic-snowy-donat.png",
+      "kategori": "Donuts Series",
+      "jumlahLike": 190,
+      "stok": 18
+    },
+    {
+      "id": 59,
+      "nama": "Matcha Biscoff Crunchy Donat",
+      "deskripsi": "Donat lembut dengan topping dan rasa matcha biscoff crunchy donat.",
+      "harga": 13000,
+      "img": "../assets/menu/matcha-biscoff-crunchy-donat.png",
+      "kategori": "Donuts Series",
+      "jumlahLike": 10,
+      "stok": 4
+    },
+    {
+      "id": 60,
+      "nama": "Oreo Cookies&Cream Donat",
+      "deskripsi": "Donat lembut dengan topping dan rasa oreo cookies&cream donat.",
+      "harga": 13000,
+      "img": "../assets/menu/oreo-cookiesandcream-donat.png",
+      "kategori": "Donuts Series",
+      "jumlahLike": 17,
+      "stok": 13
+    },
+    {
+      "id": 61,
+      "nama": "Redvelvet Dream Donat",
+      "deskripsi": "Donat lembut dengan topping dan rasa redvelvet dream donat.",
+      "harga": 13000,
+      "img": "../assets/menu/redvelvet-dream-donat.png",
+      "kategori": "Donuts Series",
+      "jumlahLike": 175,
+      "stok": 3
+    },
+    {
+      "id": 62,
+      "nama": "Redvelvet Oreo Donat",
+      "deskripsi": "Donat lembut dengan topping dan rasa redvelvet oreo donat.",
+      "harga": 13000,
+      "img": "../assets/menu/redvelvet-oreo-donat.png",
+      "kategori": "Donuts Series",
+      "jumlahLike": 60,
+      "stok": 18
+    },
+    {
+      "id": 63,
+      "nama": "Tiramisu Almond Donat",
+      "deskripsi": "Donat lembut dengan topping dan rasa tiramisu almond donat.",
+      "harga": 16000,
+      "img": "../assets/menu/tiramisu-almond-donat.png",
+      "kategori": "Donuts Series",
+      "jumlahLike": 218,
+      "stok": 10
+    },
+    {
+      "id": 64,
+      "nama": "Vanilla Berry Biscoff Donat",
+      "deskripsi": "Donat lembut dengan topping dan rasa vanilla berry biscoff donat.",
+      "harga": 13000,
+      "img": "../assets/menu/vanilla-berry-biscoff-donat.png",
+      "kategori": "Donuts Series",
+      "jumlahLike": 83,
+      "stok": 21
+    },
+    {
+      "id": 65,
+      "nama": "Brownies Cheese Cake",
+      "deskripsi": "Kue lembut dengan perpaduan rasa brownies cheese cake.",
+      "harga": 25000,
+      "img": "../assets/menu/brownies-cheese-cake.png",
+      "kategori": "Cake Series",
+      "jumlahLike": 33,
+      "stok": 20
+    },
+    {
+      "id": 66,
+      "nama": "Burnt Cheese Cake",
+      "deskripsi": "Kue lembut dengan perpaduan rasa burnt cheese cake.",
+      "harga": 30000,
+      "img": "../assets/menu/burnt-cheese-cake.png",
+      "kategori": "Cake Series",
+      "jumlahLike": 21,
+      "stok": 12
+    },
+    {
+      "id": 67,
+      "nama": "Choco Kunafa Cheese Cake",
+      "deskripsi": "Minuman cokelat dengan cita rasa choco kunafa cheese cake yang lembut dan nikmat.",
+      "harga": 39500,
+      "img": "../assets/menu/choco-kunafa-cheese-cake.png",
+      "kategori": "Cake Series",
+      "jumlahLike": 14,
+      "stok": 19
+    },
+    {
+      "id": 68,
+      "nama": "Chocolate Cake",
+      "deskripsi": "Minuman cokelat dengan cita rasa chocolate cake yang lembut dan nikmat.",
+      "harga": 18000,
+      "img": "../assets/menu/chocolate-cake.png",
+      "kategori": "Cake Series",
+      "jumlahLike": 122,
+      "stok": 7
+    },
+    {
+      "id": 69,
+      "nama": "Matcha Cake",
+      "deskripsi": "Kue lembut dengan perpaduan rasa matcha cake.",
+      "harga": 18000,
+      "img": "../assets/menu/matcha-cake.png",
+      "kategori": "Cake Series",
+      "jumlahLike": 102,
+      "stok": 23
+    },
+    {
+      "id": 70,
+      "nama": "Matcha Cheese Cake",
+      "deskripsi": "Kue lembut dengan perpaduan rasa matcha cheese cake.",
+      "harga": 32000,
+      "img": "../assets/menu/matcha-cheese-cake.png",
+      "kategori": "Cake Series",
+      "jumlahLike": 190,
+      "stok": 3
+    },
+    {
+      "id": 71,
+      "nama": "Redvelvet Cake",
+      "deskripsi": "Kue lembut dengan perpaduan rasa redvelvet cake.",
+      "harga": 18000,
+      "img": "../assets/menu/redvelvet-cake.png",
+      "kategori": "Cake Series",
+      "jumlahLike": 70,
+      "stok": 2
+    },
+    {
+      "id": 72,
+      "nama": "Strawberry Cake",
+      "deskripsi": "Kue lembut dengan perpaduan rasa strawberry cake.",
+      "harga": 22000,
+      "img": "../assets/menu/strawberry-cake.png",
+      "kategori": "Cake Series",
+      "jumlahLike": 114,
+      "stok": 22
+    },
+    {
+      "id": 73,
+      "nama": "Strawberry Cheese Cake",
+      "deskripsi": "Kue lembut dengan perpaduan rasa strawberry cheese cake.",
+      "harga": 32000,
+      "img": "../assets/menu/strawberry-cheese-cake.png",
+      "kategori": "Cake Series",
+      "jumlahLike": 1,
+      "stok": 8
+    },
+    {
+      "id": 74,
+      "nama": "Ube Cake",
+      "deskripsi": "Kue lembut dengan perpaduan rasa ube cake.",
+      "harga": 18000,
+      "img": "../assets/menu/ube-cake.png",
+      "kategori": "Cake Series",
+      "jumlahLike": 39,
+      "stok": 25
+    },
+    {
+      "id": 75,
+      "nama": "Ube Cheese Cake",
+      "deskripsi": "Kue lembut dengan perpaduan rasa ube cheese cake.",
+      "harga": 28000,
+      "img": "../assets/menu/ube-cheese-cake.png",
+      "kategori": "Cake Series",
+      "jumlahLike": 70,
+      "stok": 10
+    },
+    {
+      "id": 76,
+      "nama": "Rice Bowl Blackpaper",
+      "deskripsi": "Nasi dalam bowl dengan lauk dan bumbu blackpaper.",
+      "harga": 23000,
+      "img": "../assets/menu/rice-bowl-blackpaper.png",
+      "kategori": "Rice Bowl Series",
+      "jumlahLike": 74,
+      "stok": 3
+    },
+    {
+      "id": 77,
+      "nama": "Rice Bowl Salted Egg",
+      "deskripsi": "Nasi dalam bowl dengan lauk dan bumbu salted egg.",
+      "harga": 23000,
+      "img": "../assets/menu/rice-bowl-salted-egg.png",
+      "kategori": "Rice Bowl Series",
+      "jumlahLike": 233,
+      "stok": 8
+    },
+    {
+      "id": 78,
+      "nama": "Rice Bowl Sambal Matah",
+      "deskripsi": "Nasi dalam bowl dengan lauk dan bumbu sambal matah.",
+      "harga": 23000,
+      "img": "../assets/menu/rice-bowl-sambal-matah.png",
+      "kategori": "Rice Bowl Series",
+      "jumlahLike": 223,
+      "stok": 4
+    },
+    {
+      "id": 79,
+      "nama": "Burger Black Monster Cheese",
+      "deskripsi": "Burger dengan perpaduan burger black monster cheese yang mengenyangkan.",
+      "harga": 34000,
+      "img": "../assets/menu/burger-black-monster-cheese.png",
+      "kategori": "Burger Series",
+      "jumlahLike": 33,
+      "stok": 13
+    },
+    {
+      "id": 80,
+      "nama": "Burger Classic Beef",
+      "deskripsi": "Burger dengan perpaduan burger classic beef yang mengenyangkan.",
+      "harga": 22000,
+      "img": "../assets/menu/burger-classic-beef.png",
+      "kategori": "Burger Series",
+      "jumlahLike": 73,
+      "stok": 9
+    },
+    {
+      "id": 81,
+      "nama": "Burger Spicy Chicken",
+      "deskripsi": "Burger dengan perpaduan burger spicy chicken yang mengenyangkan.",
+      "harga": 20000,
+      "img": "../assets/menu/burger-spicy-chicken.png",
+      "kategori": "Burger Series",
+      "jumlahLike": 186,
+      "stok": 15
+    },
+    {
+      "id": 82,
+      "nama": "Spagetti Aglio E Olio",
+      "deskripsi": "Spageti dengan saus dan cita rasa aglio e olio.",
+      "harga": 21000,
+      "img": "../assets/menu/spagetti-aglio-e-olio.png",
+      "kategori": "Spaghetti Series",
+      "jumlahLike": 10,
+      "stok": 21
+    },
+    {
+      "id": 83,
+      "nama": "Spagetti Bolognese",
+      "deskripsi": "Spageti dengan saus dan cita rasa bolognese.",
+      "harga": 26000,
+      "img": "../assets/menu/spagetti-bolognese.png",
+      "kategori": "Spaghetti Series",
+      "jumlahLike": 67,
+      "stok": 12
+    },
+    {
+      "id": 84,
+      "nama": "Spagetti Carbonara",
+      "deskripsi": "Spageti dengan saus dan cita rasa carbonara.",
+      "harga": 30000,
+      "img": "../assets/menu/spagetti-carbonara.png",
+      "kategori": "Spaghetti Series",
+      "jumlahLike": 185,
+      "stok": 6
+    },
+    {
+      "id": 85,
+      "nama": "Chilli Oil Beef",
+      "deskripsi": "Hidangan mie dengan topping beef dan chili oil.",
+      "harga": 21000,
+      "img": "../assets/menu/chilli-oil-beef.png",
+      "kategori": "Noodle Series",
+      "jumlahLike": 40,
+      "stok": 12
+    },
+    {
+      "id": 86,
+      "nama": "Chilli Oil Charsiu",
+      "deskripsi": "Hidangan mie dengan topping charsiu dan chili oil.",
+      "harga": 21000,
+      "img": "../assets/menu/chilli-oil-charsiu.png",
+      "kategori": "Noodle Series",
+      "jumlahLike": 239,
+      "stok": 12
+    },
+    {
+      "id": 87,
+      "nama": "Chilli Oil Katsu",
+      "deskripsi": "Hidangan mie dengan topping katsu dan chili oil.",
+      "harga": 16000,
+      "img": "../assets/menu/chilli-oil-katsu.png",
+      "kategori": "Noodle Series",
+      "jumlahLike": 174,
+      "stok": 7
+    },
+    {
+      "id": 88,
+      "nama": "Iga Bakar",
+      "deskripsi": "Iga sapi yang diolah dengan cara bakar.",
+      "harga": 40000,
+      "img": "../assets/menu/iga-bakar.png",
+      "kategori": "Iga Series",
+      "jumlahLike": 188,
+      "stok": 22
+    },
+    {
+      "id": 89,
+      "nama": "Iga Goreng",
+      "deskripsi": "Iga sapi yang diolah dengan cara goreng.",
+      "harga": 40000,
+      "img": "../assets/menu/iga-goreng.png",
+      "kategori": "Iga Series",
+      "jumlahLike": 74,
+      "stok": 9
+    },
+    {
+      "id": 90,
+      "nama": "Add Rice",
+      "deskripsi": "Tambahan nasi putih untuk melengkapi hidangan.",
+      "harga": 5000,
+      "img": "../assets/menu/add-rice.png",
+      "kategori": "Fried Rice Series",
+      "jumlahLike": 39,
+      "stok": 23
+    },
+    {
+      "id": 91,
+      "nama": "Fried Rice Beef Sambal Ijo",
+      "deskripsi": "Nasi goreng dengan perpaduan bumbu dan rasa beef sambal ijo.",
+      "harga": 23000,
+      "img": "../assets/menu/fried-rice-beef-sambal-ijo.png",
+      "kategori": "Fried Rice Series",
+      "jumlahLike": 64,
+      "stok": 22
+    },
+    {
+      "id": 92,
+      "nama": "Fried Rice Brise.",
+      "deskripsi": "Minuman spesial yang segar dengan perpaduan rasa fried rice brise..",
+      "harga": 18000,
+      "img": "../assets/menu/fried-rice-brise.png",
+      "kategori": "Fried Rice Series",
+      "jumlahLike": 75,
+      "stok": 21
+    },
+    {
+      "id": 93,
+      "nama": "Fried Rice Jawa",
+      "deskripsi": "Nasi goreng dengan perpaduan bumbu dan rasa jawa.",
+      "harga": 16000,
+      "img": "../assets/menu/fried-rice-jawa.png",
+      "kategori": "Fried Rice Series",
+      "jumlahLike": 159,
+      "stok": 3
+    },
+    {
+      "id": 94,
+      "nama": "Almond Croissant",
+      "deskripsi": "Croissant berlapis yang renyah dengan isian atau rasa almond croissant.",
+      "harga": 24000,
+      "img": "../assets/menu/almond-croissant.png",
+      "kategori": "Pastry & Cake",
+      "jumlahLike": 69,
+      "stok": 20
+    },
+    {
+      "id": 95,
+      "nama": "Black Matcha Saltbread",
+      "deskripsi": "Roti saltbread lembut dengan cita rasa black matcha saltbread.",
+      "harga": 15000,
+      "img": "../assets/menu/black-matcha-saltbread.png",
+      "kategori": "Pastry & Cake",
+      "jumlahLike": 112,
+      "stok": 21
+    },
+    {
+      "id": 96,
+      "nama": "Bread Butter Pudding",
+      "deskripsi": "Puding lembut dengan rasa manis yang nikmat.",
+      "harga": 15000,
+      "img": "../assets/menu/bread-butter-pudding.png",
+      "kategori": "Pastry & Cake",
+      "jumlahLike": 63,
+      "stok": 6
+    },
+    {
+      "id": 97,
+      "nama": "Butter Croissant",
+      "deskripsi": "Croissant berlapis yang renyah dengan isian atau rasa butter croissant.",
+      "harga": 15000,
+      "img": "../assets/menu/butter-croissant.png",
+      "kategori": "Pastry & Cake",
+      "jumlahLike": 200,
+      "stok": 18
+    },
+    {
+      "id": 98,
+      "nama": "Caramel Croissant",
+      "deskripsi": "Croissant berlapis yang renyah dengan isian atau rasa caramel croissant.",
+      "harga": 30000,
+      "img": "../assets/menu/caramel-croissant.png",
+      "kategori": "Pastry & Cake",
+      "jumlahLike": 40,
+      "stok": 24
+    },
+    {
+      "id": 99,
+      "nama": "Cheesy Patty Saltbread",
+      "deskripsi": "Roti saltbread lembut dengan cita rasa cheesy patty saltbread.",
+      "harga": 18000,
+      "img": "../assets/menu/cheesy-patty-saltbread.png",
+      "kategori": "Pastry & Cake",
+      "jumlahLike": 222,
+      "stok": 8
+    },
+    {
+      "id": 100,
+      "nama": "Choco Berry Saltbread",
+      "deskripsi": "Minuman cokelat dengan cita rasa choco berry saltbread yang lembut dan nikmat.",
+      "harga": 15000,
+      "img": "../assets/menu/choco-berry-saltbread.png",
+      "kategori": "Pastry & Cake",
+      "jumlahLike": 81,
+      "stok": 6
+    },
+    {
+      "id": 101,
+      "nama": "Choco Pistachio Kunafa Saltbread",
+      "deskripsi": "Minuman cokelat dengan cita rasa choco pistachio kunafa saltbread yang lembut dan nikmat.",
+      "harga": 20000,
+      "img": "../assets/menu/choco-pistachio-kunafa-saltbread.png",
+      "kategori": "Pastry & Cake",
+      "jumlahLike": 66,
+      "stok": 15
+    },
+    {
+      "id": 102,
+      "nama": "Chocolate Croissant",
+      "deskripsi": "Minuman cokelat dengan cita rasa chocolate croissant yang lembut dan nikmat.",
+      "harga": 22000,
+      "img": "../assets/menu/chocolate-croissant.png",
+      "kategori": "Pastry & Cake",
+      "jumlahLike": 53,
+      "stok": 13
+    },
+    {
+      "id": 103,
+      "nama": "Chocolate Soft Cookies",
+      "deskripsi": "Minuman cokelat dengan cita rasa chocolate soft cookies yang lembut dan nikmat.",
+      "harga": 12000,
+      "img": "../assets/menu/chocolate-soft-cookies.png",
+      "kategori": "Pastry & Cake",
+      "jumlahLike": 8,
+      "stok": 9
+    },
+    {
+      "id": 104,
+      "nama": "Cream & Cookies Croissant",
+      "deskripsi": "Croissant berlapis yang renyah dengan isian atau rasa cream & cookies croissant.",
+      "harga": 22000,
+      "img": "../assets/menu/cream-and-cookies-croissant.png",
+      "kategori": "Pastry & Cake",
+      "jumlahLike": 131,
+      "stok": 21
+    },
+    {
+      "id": 105,
+      "nama": "Cream & Cookies Saltbread",
+      "deskripsi": "Roti saltbread lembut dengan cita rasa cream & cookies saltbread.",
+      "harga": 15000,
+      "img": "../assets/menu/cream-and-cookies-saltbread.png",
+      "kategori": "Pastry & Cake",
+      "jumlahLike": 137,
+      "stok": 23
+    },
+    {
+      "id": 106,
+      "nama": "Floss Fire Saltbread",
+      "deskripsi": "Roti saltbread lembut dengan cita rasa floss fire saltbread.",
+      "harga": 15000,
+      "img": "../assets/menu/floss-fire-saltbread.png",
+      "kategori": "Pastry & Cake",
+      "jumlahLike": 177,
+      "stok": 18
+    },
+    {
+      "id": 107,
+      "nama": "Korean Garlic Bread",
+      "deskripsi": "Menu korean garlic bread dengan cita rasa lezat, cocok dinikmati kapan saja.",
+      "harga": 16000,
+      "img": "../assets/menu/korean-garlic-bread.png",
+      "kategori": "Pastry & Cake",
+      "jumlahLike": 145,
+      "stok": 8
+    },
+    {
+      "id": 108,
+      "nama": "Korean Garlic Saltbread",
+      "deskripsi": "Roti saltbread lembut dengan cita rasa korean garlic saltbread.",
+      "harga": 16000,
+      "img": "../assets/menu/korean-garlic-saltbread.png",
+      "kategori": "Pastry & Cake",
+      "jumlahLike": 219,
+      "stok": 22
+    },
+    {
+      "id": 109,
+      "nama": "Matcha Berry Saltbread",
+      "deskripsi": "Roti saltbread lembut dengan cita rasa matcha berry saltbread.",
+      "harga": 15000,
+      "img": "../assets/menu/matcha-berry-saltbread.png",
+      "kategori": "Pastry & Cake",
+      "jumlahLike": 54,
+      "stok": 11
+    },
+    {
+      "id": 110,
+      "nama": "Matcha Soft Cookies",
+      "deskripsi": "Kue kering lembut dengan rasa matcha soft cookies.",
+      "harga": 12000,
+      "img": "../assets/menu/matcha-soft-cookies.png",
+      "kategori": "Pastry & Cake",
+      "jumlahLike": 68,
+      "stok": 25
+    },
+    {
+      "id": 111,
+      "nama": "Original Soft Cookies",
+      "deskripsi": "Kue kering lembut dengan rasa original soft cookies.",
+      "harga": 12000,
+      "img": "../assets/menu/original-soft-cookies.png",
+      "kategori": "Pastry & Cake",
+      "jumlahLike": 90,
+      "stok": 25
+    },
+    {
+      "id": 112,
+      "nama": "Perfect Choco Saltbread",
+      "deskripsi": "Minuman cokelat dengan cita rasa perfect choco saltbread yang lembut dan nikmat.",
+      "harga": 13000,
+      "img": "../assets/menu/perfect-choco-saltbread.png",
+      "kategori": "Pastry & Cake",
+      "jumlahLike": 79,
+      "stok": 2
+    },
+    {
+      "id": 113,
+      "nama": "Pistachio Kunafa Croissant",
+      "deskripsi": "Croissant berlapis yang renyah dengan isian atau rasa pistachio kunafa croissant.",
+      "harga": 32000,
+      "img": "../assets/menu/pistachio-kunafa-croissant.png",
+      "kategori": "Pastry & Cake",
+      "jumlahLike": 164,
+      "stok": 8
+    },
+    {
+      "id": 114,
+      "nama": "Redvelvet Soft Cookies",
+      "deskripsi": "Kue kering lembut dengan rasa redvelvet soft cookies.",
+      "harga": 12000,
+      "img": "../assets/menu/redvelvet-soft-cookies.png",
+      "kategori": "Pastry & Cake",
+      "jumlahLike": 235,
+      "stok": 2
+    },
+    {
+      "id": 115,
+      "nama": "Strawberry Cream Saltbread",
+      "deskripsi": "Roti saltbread lembut dengan cita rasa strawberry cream saltbread.",
+      "harga": 15000,
+      "img": "../assets/menu/strawberry-cream-saltbread.png",
+      "kategori": "Pastry & Cake",
+      "jumlahLike": 37,
+      "stok": 11
+    },
+    {
+      "id": 116,
+      "nama": "Strawberry Croissant",
+      "deskripsi": "Croissant berlapis yang renyah dengan isian atau rasa strawberry croissant.",
+      "harga": 27000,
+      "img": "../assets/menu/strawberry-croissant.png",
+      "kategori": "Pastry & Cake",
+      "jumlahLike": 212,
+      "stok": 13
+    },
+    {
+      "id": 117,
+      "nama": "Taro Soft Cookies",
+      "deskripsi": "Kue kering lembut dengan rasa taro soft cookies.",
+      "harga": 12000,
+      "img": "../assets/menu/taro-soft-cookies.png",
+      "kategori": "Pastry & Cake",
+      "jumlahLike": 198,
+      "stok": 9
+    }
+]

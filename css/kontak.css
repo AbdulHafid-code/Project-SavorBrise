@@ -45,7 +45,7 @@ body {
 }
 
 .heroSection h3{
-    font-size: 20px;
+    font-size: 16px;
 }
 
 .heroSection h1, h3{
@@ -60,6 +60,24 @@ body {
     height: 50%;
     background: linear-gradient(to bottom, #00000000, var(--blackBg-color));
     z-index: 1;
+}
+
+@media screen and (max-width: 768px){
+    .kontakSection{
+        padding: 200px 25px;
+        background-position: 45% center;
+    }
+
+    .kontakSection h1{
+        text-align: center;
+        font-size: 40px;
+        line-height: 42px;
+    }
+
+    .kontakSection h3{
+        text-align: center;
+        font-size: 12px;
+    }
 }
 
 /* ============================= jam operasional ====================================== */
@@ -142,6 +160,30 @@ body {
     }
 }
 
+@media screen and (max-width: 768px){
+    .operasionalSection{
+        padding: 25px;
+    }
+
+    .operasionalSection h2{
+        text-align: center;
+        font-size: 25px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .operasionalSection .jam {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        width: 100%;
+    }
+    .operasionalSection .jam .card {
+        padding:15px;
+    }
+}
+
 /* ================================= sosmed ====================================== */
 .sosmedSection{
     display: flex;
@@ -217,6 +259,22 @@ body {
     font-size: 12px;
 }
 
+@media screen and (max-width: 768px){
+    .sosmedSection{
+        padding: 25px;
+    }
+
+    .sosmedSection h2{
+        text-align: center;
+        font-size: 25px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    .sosmedSection .sosmed{
+        flex-direction: column;
+    }
+}
 
 
 /* ================================= maps ====================================== */
@@ -238,4 +296,10 @@ body {
     height: 100%;
     border: none;
     display: block;
+}
+
+@media screen and (max-width: 768px){
+    .mapsSection{
+        padding: 25px;
+    }
 }
