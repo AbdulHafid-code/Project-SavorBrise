@@ -492,7 +492,7 @@ body {
 .visimisiCards .visi {
     display: flex;
     flex-direction: column;
-    justify-content: center;
+    justify-content: start;
 }
 
 .visimisiCards .visi h3,
@@ -714,7 +714,7 @@ body {
     font-weight: 400;
     line-height: 1.8;
     opacity: .8;
-    margin-top: auto;
+    /* margin-top: auto; */
 }
 
 @media screen and (max-width: 900px) {
