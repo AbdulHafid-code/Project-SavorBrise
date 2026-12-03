@@ -31,7 +31,7 @@
     },
     {
       "id": 4,
-      "nama": "Butterscotch Latte Ice / Hot",
+      "nama": "Butterscotch Latte",
       "deskripsi": "Minuman latte dengan perpaduan espresso, susu, dan sentuhan rasa butterscotch  ice / hot.",
       "harga": 21000,
       "img": "../assets/menu/butterscotch-latte-ice-hot.png",
@@ -264,17 +264,17 @@
       "nama": "Es Batu",
       "deskripsi": "Tambahan es batu untuk menyajikan minuman lebih dingin.",
       "harga": 2000,
-      "img": "../assets/menu/es-batu.png",
+      "img": "../assets/menu/s-batu.png",
       "kategori": "Juice Series",
       "jumlahLike": 108,
       "stok": 23
     },
     {
       "id": 28,
-      "nama": "Guava Juice",
-      "deskripsi": "Minuman segar berbahan guava.",
+      "nama": "Strowberry Juice",
+      "deskripsi": "Minuman segar berbahan Strowberry.",
       "harga": 15000,
-      "img": "../assets/menu/guava-juice.png",
+      "img": "../assets/menu/strobery-juice.png",
       "kategori": "Juice Series",
       "jumlahLike": 230,
       "stok": 21
