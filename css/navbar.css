@@ -220,3 +220,59 @@
         display: none;
     }
 }
+
+
+/* tombol kembali ke atas */
+.backToTop {
+    position: fixed;
+    right: 30px;
+    bottom: 30px;
+
+    width: 45px;
+    height: 45px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: var(--mocha-color);
+    color: var(--cream-color);
+
+    border: none;
+    border-radius: 10px;
+
+    font-size: 22px;
+    cursor: pointer;
+
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(15px);
+
+    transition: all .3s ease;
+    z-index: 99;
+}
+
+/* tombol muncul */
+.backToTop.show {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+/* hover */
+.backToTop:hover {
+    background: var(--beige-color);
+    color: var(--exspreso-color);
+    transform: translateY(-5px);
+}
+
+/* responsive */
+@media screen and (max-width: 768px) {
+    .backToTop {
+        right: 20px;
+        bottom: 20px;
+        width: 40px;
+        height: 40px;
+        font-size: 19px;
+    }
+}

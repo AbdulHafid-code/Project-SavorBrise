@@ -397,40 +397,90 @@ body {
 
 
 /* ============================================= promo unggulan =========================================== */
-.promoSection{
+.promoSection {
     position: relative;
     background: var(--bgBlack-color);
-    padding: 70px 0;
+    padding: 70px;
+    overflow: hidden;
 }
 
-.promoSection .promo{
+.promoSection .promo {
     display: flex;
-    gap: 20px;
-    padding: 0 70px;
-    overflow-x: auto;
-    scrollbar-width: none;
     width: 100%;
-}
-
-.promoSection .promo img{
-    width: 100%;
-    flex: 0 0 100%;
+    overflow: hidden;
     border-radius: 10px;
 }
 
-@media screen and (max-width: 768px){
-    .promoSection{
-        padding: 10px 0;
+.promoSection .promoSlide {
+    flex: 0 0 100%;
+    width: 100%;
+    transition: transform .6s ease-in-out;
+}
+
+.promoSection .promoSlide img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+/* navigasi */
+.promoSection button {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    width: 40px;
+    height: 40px;
+
+    border: none;
+    border-radius: 50%;
+
+    background: var(--cream-color);
+    color: var(--exspreso-color);
+
+    font-size: 20px;
+    cursor: pointer;
+    z-index: 2;
+
+    transition: .3s ease;
+}
+
+.promoSection button:hover {
+    background: var(--exspreso-color);
+    color: var(--cream-color);
+}
+
+.promoSection .promoPrev {
+    left: 85px;
+}
+
+.promoSection .promoNext {
+    right: 85px;
+}
+
+/* responsive */
+@media screen and (max-width: 768px) {
+    .promoSection {
+        padding: 20px 25px;
     }
 
-    .promoSection .promo{
-        gap: 10px;
-        padding: 0 25px;
+    .promoSection button {
+        width: 30px;
+        height: 30px;
+        font-size: 15px;
     }
 
-    .promoSection .promo img{
-        /* flex: 0 0 90%; */
-        width: 100%;
+    .promoSection .promoPrev {
+        left: 30px;
+    }
+
+    .promoSection .promoNext {
+        right: 30px;
     }
 }
 
@@ -463,7 +513,7 @@ body {
 .komitmenSection .komitmen{
     display: flex;
     background-color: #3b29239e;
-    padding: 10px;
+    padding: 10px 0;
     border-radius: 10px;
     border: 2px solid var(--exspreso-color);
 
@@ -471,13 +521,12 @@ body {
 
 .komitmenSection .komitmen .cardKomitmen{
     display: block;
-    padding: 10px 5px 10px 15px;
+    padding: 10px 15px 10px 15px;
     border-right: 1px solid var(--mocha-color);
 }
 
 .komitmenSection .komitmen .cardKomitmen:last-child {
     border-right: none;
-    padding: 10px 0px 10px 15px;
 }
 
 .komitmenSection .komitmen .cardKomitmen .titleCard{
@@ -506,9 +555,10 @@ body {
 
 .komitmenSection .komitmen .cardKomitmen p{
     color: var(--cream-color);
-    font-size: 11px;
+    font-size: 12px;
     font-weight: 400;
     opacity: 60%;
+    text-align: justify;
 }
 
 @media screen and (max-width: 768px){
@@ -610,6 +660,7 @@ body {
 .tentangSection .info .sumberDaya{
     display: flex;
     justify-content: space-between;
+    width: 100%;
 }
 
 .tentangSection .info .sumberDaya .card{
@@ -703,6 +754,7 @@ body {
 
     .tentangSection .info .sumberDaya .card img{
         width: 30px;
+        gap: 20px;
     }
     .tentangSection .info .sumberDaya .card h4{
         font-size: 25px;

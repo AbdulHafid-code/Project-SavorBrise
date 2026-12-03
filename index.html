@@ -82,32 +82,41 @@
             </div>
 
             <div id="menuUnggulan" class="menuUnggulan">
-                <!-- <div class="menuCard">
-                    <img src="assets/menu/ice.png" alt="Coffee Latte">
-                    <div class="infoMenu">
-                        <h3>Coffee Latte</h3>
-                        <p>Kopi Latte Lembut Dimulut Dengan Aroma Kopi Robusta.</p>
-                        <div class="menuBottom">
-                            <h4>Rp 15.000</h4>
-                            <button class="btnCart" type="button">
-                                <i class="bi bi-basket"></i> <span>Keranjang</span>
-                            </button>
-                        </div>
-                    </div>
-
-                    <a href="detail-menu.html" class="cardLink" aria-label="Lihat detail Coffee Latte">
-                    </a>
-                </div> -->
+                <!-- isi -->
             </div>
         </section>
 
         <!-- promo -->
         <div id="promoSection" class="promoSection">
+
             <div class="promo">
-                <img class="card" src="assets/promo/cake.jpg" alt="">
-                <img class="card" src="assets/promo/chicken.jpg" alt="">
-                <img class="card" src="assets/promo/coffee.jpg" alt="">
+
+                <div class="promoSlide">
+                    <img src="assets/promo/cake.jpg" alt="Promo Cake">
+                </div>
+
+                <div class="promoSlide">
+                    <img src="assets/promo/chicken.jpg" alt="Promo Chicken">
+                </div>
+
+                <div class="promoSlide">
+                    <img src="assets/promo/coffee.jpg" alt="Promo Coffee">
+                </div>
+
             </div>
+
+            <!-- Tombol navigasi -->
+            <button class="promoPrev">
+                <i class="bi bi-chevron-left"></i>
+            </button>
+
+            <button class="promoNext">
+                <i class="bi bi-chevron-right"></i>
+            </button>
+
+            <!-- Indikator -->
+            <!-- <div class="promoDots"></div> -->
+
         </div>
 
         <!-- komitment section -->
@@ -216,6 +225,19 @@
                 <a href="pages/Kontak.html">Kontak</a>
             </div>
             <div class="menuFooter">
+                <h3>Jam Operasional</h3>
+
+                <div class="jamFooter">
+                    <span>Senin</span><span>: 08.00 - 02.00</span>
+                    <span>Selasa</span><span>: 08.00 - 02.00</span>
+                    <span>Rabu</span><span>: 08.00 - 02.00</span>
+                    <span>Kamis</span><span>: 08.00 - 02.00</span>
+                    <span>Jumat</span><span>: 08.00 - 02.00</span>
+                    <span>Sabtu</span><span>: 08.00 - 02.00</span>
+                    <span>Minggu</span><span>: 08.00 - 02.00</span>
+                </div>
+            </div>
+            <div class="menuFooter">
                 <h3>Kontak</h3>
                 <a href="https://www.google.com/maps/search/?api=1&query=Jl.+Mastrip,+Sumbersari,+Jember"
                     target="_blank" rel="noopener noreferrer"><i class="bi bi-geo-alt"></i><span>Jl. Mastrip,
@@ -245,10 +267,16 @@
         </div>
     </footer>
 
+    <!-- tombol kembali ke atas -->
+    <button id="backToTop" class="backToTop">
+        <i class="bi bi-arrow-up"></i>
+    </button>
+
     <script src="js/navbar.js"></script>
     <script src="js/cart.js"></script>
     <script src="js/checkout.js"></script>
     <script src="js/rekomendasi.js"></script>
+    <script src="js/carausel.js"></script>
 </body>
 
 </html>

@@ -84,106 +84,173 @@ body {
 }
 
 /* ============================= jam operasional ====================================== */
-.operasionalSection{
+/* OPERASIONAL */
+.operasionalSection {
     display: flex;
     flex-direction: column;
-    justify-content: center;
-    align-items: center;
     padding: 70px;
+    background: var(--bgBlack-color);
 }
 
-.operasionalSection h2{
-    position: relative;
+/* HEADER */
+.operasionalHeader {
+    max-width: 650px;
+    margin: 0 auto 40px;
+    text-align: center;
+}
+
+.operasionalHeader span {
+    color: var(--mocha-color);
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 3px;
+}
+
+.operasionalHeader h2 {
     color: var(--cream-color);
     font-size: 30px;
     font-weight: 600;
-    margin-bottom: 30px;
+    margin: 12px 0 15px;
 }
 
-.operasionalSection h2::after{
+.operasionalHeader h2::after {
     content: "";
     display: block;
-    width:170px;
+    width: 90px;
     height: 3px;
+    margin: 12px auto 0;
     background: var(--mocha-color);
     border-radius: 2px;
 }
 
-.operasionalSection .jam {
-    display: grid;
-    grid-template-columns: repeat(8, 1fr);
-    gap: 10px;
-    width: 100%;
-}
-
-.operasionalSection .jam .card {
-    grid-column: span 2;
-    width: 100%;
-    box-sizing: border-box;
-    background: #3b29239e;
-    padding:25px;
-    border-radius: 20px 0 20px 0;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 5px;
-}
-
-/* Mengatur posisi 3 card terakhir */
-.operasionalSection .jam .card:nth-child(5) {
-    grid-column: 2 / span 2;
-}
-
-.operasionalSection .jam .card:nth-child(6) {
-    grid-column: 4 / span 2;
-}
-
-.operasionalSection .jam .card:nth-child(7) {
-    grid-column: 6 / span 2;
-}
-
-.operasionalSection h3{
-    padding: 5px 15px;
-    background: var(--mocha-color);
-    width: fit-content;
+.operasionalHeader p {
     color: var(--cream-color);
-}
-
-.operasionalSection h4{
-    font-weight: 400;
     font-size: 14px;
+    line-height: 1.8;
+    opacity: .75;
+}
+
+/* JAM OPERASIONAL */
+.operasionalSection .jam {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: stretch;
+    gap: 20px;
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* CARD */
+.operasionalSection .jam .card {
+    display: flex;
+    flex: 1 1 calc(25% - 20px);
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+
+    min-width: 0;
+    max-width: calc(25% - 15px);
+    min-height: 160px;
+
+    padding: 25px 15px;
+
+    background: #3b29239e;
+    border: 1px solid #ffffff12;
+    border-radius: 15px;
+
+    transition: all .3s ease;
+}
+
+.operasionalSection .jam .card:hover {
+    transform: translateY(-5px);
+    border-color: var(--mocha-color);
+}
+
+/* HARI */
+.operasionalSection .jam .card h3 {
+    padding: 7px 20px;
+    background: var(--mocha-color);
+    border-radius: 5px;
+
+    color: var(--cream-color);
+    font-size: 15px;
+    font-weight: 500;
+}
+
+/* WAKTU */
+.operasionalSection .jam .card h4 {
+    color: var(--cream-color);
+    font-size: 14px;
+    font-weight: 400;
+}
+
+/* HARI AKTIF */
+.operasionalSection .jam .card.active {
+    background: var(--beige-color);
+    border-color: var(--beige-color);
+}
+
+.operasionalSection .jam .card.active h3 {
+    background: var(--espresso-color);
     color: var(--cream-color);
 }
 
-.operasionalSection .jam .active{
-    background: var(--beige-color);
+.operasionalSection .jam .card.active h4 {
+    color: var(--espresso-color);
+    font-weight: 600;
+}
 
-    h4{
-        color: var(--exspreso-color);
+/* TABLET */
+@media screen and (max-width: 900px) {
+    .operasionalSection {
+        padding: 60px 35px;
+    }
+
+    .operasionalSection .jam .card {
+        flex: 1 1 calc(33.333% - 20px);
+        max-width: calc(33.333% - 14px);
     }
 }
 
-@media screen and (max-width: 768px){
-    .operasionalSection{
-        padding: 25px;
+/* MOBILE */
+@media screen and (max-width: 600px) {
+    .operasionalSection {
+        padding: 50px 25px;
     }
 
-    .operasionalSection h2{
-        text-align: center;
-        font-size: 25px;
-        display: flex;
-        flex-direction: column;
-        align-items: center;
+    .operasionalHeader {
+        margin-bottom: 30px;
+    }
+
+    .operasionalHeader h2 {
+        font-size: 24px;
+    }
+
+    .operasionalHeader p {
+        font-size: 13px;
     }
 
     .operasionalSection .jam {
-        display: flex;
-        flex-direction: column;
-        gap: 10px;
-        width: 100%;
+        gap: 12px;
     }
+
     .operasionalSection .jam .card {
-        padding:15px;
+        flex: 1 1 calc(50% - 12px);
+        max-width: calc(50% - 6px);
+        min-height: 130px;
+        padding: 20px 10px;
+    }
+
+    .operasionalSection .jam .card h3 {
+        font-size: 13px;
+        padding: 6px 15px;
+    }
+
+    .operasionalSection .jam .card h4 {
+        font-size: 12px;
     }
 }
 

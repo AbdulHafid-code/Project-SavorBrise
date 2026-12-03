@@ -83,602 +83,874 @@ body {
 
 
 /* =================================== Cerita Kami Section =============================================== */
-.ceritaSection{
+.ceritaSection {
     position: relative;
-    padding: 70px;
+    padding: 80px 70px 40px;
+    background: var(--bgBlack-color);
     z-index: 2;
 }
 
-.ceritaSection h2{
-    position: relative;
+/* Header */
+.ceritaSection .ceritaHeader {
+    max-width: 650px;
+    margin: 0 auto 50px;
+    text-align: center;
+}
+
+.ceritaSection .sectionLabel {
+    display: inline-block;
+    color: var(--mocha-color);
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 3px;
+    margin-bottom: 10px;
+}
+
+.ceritaSection .ceritaHeader h2 {
     color: var(--cream-color);
     font-size: 30px;
     font-weight: 600;
-    margin-bottom: 30px;
+    margin-bottom: 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
 }
-.ceritaSection h2::after{
+
+.ceritaSection .ceritaHeader h2::after {
     content: "";
     display: block;
-    width:170px;
+    width: 90px;
     height: 3px;
     background: var(--mocha-color);
-    border-radius: 2px;
+    border-radius: 10px;
 }
 
-.ceritaSection .card{
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+.ceritaSection .ceritaHeader p {
+    color: var(--cream-color);
+    opacity: .75;
+    font-size: 14px;
+    line-height: 1.8;
 }
 
-.ceritaSection .card img{
+.ceritaSection .ceritaContainer {
+    display: flex;
+    flex-direction: column;
+    gap: 35px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.ceritaSection .ceritaCard {
+    display: flex;
+    align-items: stretch;
+
+    min-width: 0;
+    min-height: 350px;
+
+    background: #3b29239e;
+    border: 1px solid #ffffff12;
+    border-radius: 24px;
+    overflow: hidden;
+}
+
+/* Membalik posisi gambar */
+.ceritaSection .ceritaCard.reverse {
+    flex-direction: row-reverse;
+}
+
+.ceritaSection .ceritaImage {
+    position: relative;
+    flex: 0.9;
+    min-width: 0;
+    min-height: 350px;
+    overflow: hidden;
+}
+
+.ceritaSection .ceritaImage img {
+    position: absolute;
+    inset: 0;
+
+    display: block;
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+    transition: transform .5s ease;
+}
+
+.ceritaSection .ceritaCard:hover .ceritaImage img {
+    transform: scale(1.05);
+}
+
+.ceritaSection .ceritaNumber {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 45px;
+    height: 45px;
+
+    border-radius: 12px;
+    background: var(--cream-color);
+    color: var(--espresso-color);
+
+    font-size: 16px;
+    font-weight: 700;
+    z-index: 1;
+}
+
+.ceritaSection .ceritaContent {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+    flex: 1.1;
+    min-width: 0;
+    padding: 40px 45px;
+}
+
+.ceritaSection .ceritaCategory {
+    color: var(--mocha-color);
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+.ceritaSection .ceritaContent h3 {
+    color: var(--cream-color);
+    font-size: 25px;
+    font-weight: 600;
+    margin-bottom: 18px;
+}
+
+.ceritaSection .ceritaContent > p {
+    color: var(--cream-color);
+    font-size: 13.5px;
+    font-weight: 400;
+    line-height: 1.9;
+    opacity: .85;
+    margin-bottom: 13px;
+    text-align: justify;
+}
+
+.ceritaSection .ceritaContent > p:last-child {
+    margin-bottom: 0;
+}
+
+.ceritaSection .ceritaList {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+
+    padding: 0;
+    margin-top: 5px;
+    list-style: none;
+}
+
+.ceritaSection .ceritaList li {
+    position: relative;
+    padding-left: 20px;
+}
+
+.ceritaSection .ceritaList li::before {
+    content: "";
+    position: absolute;
+    top: 7px;
+    left: 0;
+
+    width: 8px;
+    height: 8px;
+
+    border-radius: 50%;
+    background: var(--mocha-color);
+}
+
+.ceritaSection .ceritaList li span {
+    display: block;
+    color: var(--mocha-color);
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 4px;
+}
+
+.ceritaSection .ceritaList li p {
+    color: var(--cream-color);
+    font-size: 13px;
+    line-height: 1.8;
+    opacity: .85;
+    margin: 0;
+}
+
+@media screen and (max-width: 600px) {
+
+    .ceritaSection {
+        padding: 50px 25px;
+    }
+
+    /* Header */
+    .ceritaSection .ceritaHeader {
+        margin-bottom: 30px;
+    }
+
+    .ceritaSection .ceritaHeader h2 {
+        font-size: 24px;
+    }
+
+    .ceritaSection .ceritaHeader p {
+        font-size: 13px;
+    }
+
+    /* Container */
+    .ceritaSection .ceritaContainer {
+        gap: 25px;
+    }
+
+    /* Card */
+    .ceritaSection .ceritaCard,
+    .ceritaSection .ceritaCard.reverse {
+        flex-direction: column;
+        border-radius: 18px;
+    }
+
+    /* Image */
+    .ceritaSection .ceritaImage {
+        flex: none;
+        width: 100%;
+        height: 230px;
+        min-height: 230px;
+    }
+
+    /* Content */
+    .ceritaSection .ceritaContent {
+        flex: none;
+        width: 100%;
+        padding: 25px;
+    }
+
+    .ceritaSection .ceritaContent h3 {
+        font-size: 21px;
+        margin-bottom: 12px;
+    }
+
+    .ceritaSection .ceritaContent > p {
+        font-size: 13px;
+        text-align: left;
+    }
+
+    /* List */
+    .ceritaSection .ceritaList {
+        gap: 12px;
+    }
+
+    .ceritaSection .ceritaList li p {
+        font-size: 12.5px;
+    }
+
+}
+
+
+/* =================================== Visi Misi Section =============================================== */
+.visimisiSection {
+    padding: 40px 80px;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+/* HEADER */
+.visimisiHeader {
+    text-align: center;
+    margin-bottom: 5px;
+}
+
+.visimisiHeader > span {
+    color: var(--mocha-color);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.visimisiHeader h2 {
+    color: var(--cream-color);
+    font-size: 30px;
+    font-weight: 600;
+    margin-bottom: 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.visimisiHeader h2:after{
+    content: "";
+    display: block;
+    width: 90px;
+    height: 3px;
+    background: var(--mocha-color);
+    border-radius: 10px;
+}
+
+.visimisiHeader p {
+    color: var(--beige-color);
+    font-size: 13px;
+}
+
+/* GAMBAR UTAMA */
+.visimisiImage {
+    width: 100%;
+    height: 260px;
+    position: relative;
+    overflow: hidden;
+    border-radius: 18px;
+}
+
+.visimisiImage img {
     width: 100%;
     height: 100%;
     object-fit: cover;
-    display: block;
-    min-width: 0;
+    object-position: center 55%;
+    filter: brightness(0.55) saturate(0.85);
+    transition: transform 0.6s ease;
 }
 
-.ceritaSection .card .text{
-    width: 100%;
-    box-sizing: border-box;
-    padding: 20px;
-    background: #3b29239e;
+.visimisiImage:hover img {
+    transform: scale(1.04);
+}
+
+.visimisiImage .imageCaption {
+    position: absolute;
+    left: 40px;
+    bottom: 35px;
+    max-width: 500px;
+}
+
+.imageCaption span {
+    color: var(--beige-color);
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 3px;
+}
+
+.imageCaption h3 {
     color: var(--cream-color);
-    overflow-wrap: break-word;
+    font-size: 26px;
+    line-height: 1.4;
+    margin-top: 10px;
 }
 
-.ceritaSection .card img:nth-of-type(1){
-    border-radius: 30px 0 55px 0;
-}
-.ceritaSection .card img:nth-of-type(2){
-    border-radius: 60px 0 10px 0;
-}
-.ceritaSection .card img:nth-of-type(3){
-    border-radius: 60px 0 0 0;
+/* CARD CONTAINER */
+.visimisiCards {
+    display: grid;
+    grid-template-columns: 0.85fr 1.15fr;
+    gap: 20px;
+    align-items: stretch;
 }
 
-.ceritaSection .card .text:nth-of-type(1){
-    border-radius: 0 20px 60px 10px;
+/* DESAIN CARD */
+.visimisiCards .visi,
+.visimisiCards .misi {
+    background: #3b2923;
+    border: 1px solid rgba(216, 195, 165, 0.15);
+    border-radius: 18px;
+    padding: 30px;
+    box-sizing: border-box;
+    transition: transform 0.3s ease,
+                border-color 0.3s ease;
+}
+
+.visimisiCards .visi:hover,
+.visimisiCards .misi:hover {
+    transform: translateY(-5px);
+    border-color: var(--mocha-color);
+}
+
+/* BAGIAN NOMOR CARD */
+.cardHeading {
     display: flex;
-    flex-direction: column;
-    justify-content: center;
     align-items: center;
-
-    h3{
-        background: var(--mocha-color);
-        width: fit-content;
-        padding: 5px 10px;
-    }
-
-    p{
-        text-align: center;
-        font-weight: 400;
-        font-size: 13.5px;
-    }
+    gap: 12px;
+    margin-bottom: 22px;
 }
-.ceritaSection .card .text:nth-of-type(2){
-    border-radius: 0 0 0 50px;
+
+.cardNumber {
+    color: var(--mocha-color);
+    font-size: 32px;
+    font-weight: 700;
+    line-height: 1;
+}
+
+.cardLabel {
+    color: var(--beige-color);
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 2px;
+}
+
+/* VISI */
+.visimisiCards .visi {
     display: flex;
     flex-direction: column;
     justify-content: center;
-    gap: 20px;
-    padding: 40px;
-
-    h3{
-        color: var(--mocha-color);
-    }
-
-    p{
-        text-align: start;
-        font-weight: 400;
-        font-size: 13.5px;
-    }
-
-    li{
-        text-align: start;
-        font-weight: 400;
-        font-size: 13.5px;
-    }
-    li::marker {
-        color: var(--mocha-color);
-    }
-
-    span{
-        color: var(--mocha-color);
-        font-weight: 600;
-    }
-}
-.ceritaSection .card .text:nth-of-type(3){
-    border-radius: 60px 45px 0 20px;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    gap: 20px;
-    padding: 40px;
-
-    h3{
-        color: var(--mocha-color);
-    }
-
-    p{
-        text-align: start;
-        font-weight: 400;
-        font-size: 13.5px;
-    }
-
-    li{
-        text-align: start;
-        font-weight: 400;
-        font-size: 13.5px;
-    }
-    li::marker {
-        color: var(--mocha-color);
-    }
-
-    span{
-        color: var(--mocha-color);
-        font-weight: 600;
-    }
 }
 
-@media screen and (max-width: 768px){
+.visimisiCards .visi h3,
+.visimisiCards .misi h3 {
+    color: var(--cream-color);
+    font-size: 25px;
+    margin-bottom: 15px;
+}
 
-    .ceritaSection{
+.visimisiCards .visi p {
+    color: var(--beige-color);
+    font-size: 13px;
+    line-height: 1.9;
+    text-align: justify;
+}
+
+/* MISI */
+.visimisiCards .misi ul {
+    padding-left: 20px;
+    margin: 0;
+}
+
+.visimisiCards .misi li {
+    color: var(--beige-color);
+    font-size: 12.5px;
+    line-height: 1.7;
+    margin-bottom: 12px;
+    padding-left: 5px;
+    text-align: justify;
+}
+
+.visimisiCards .misi li:last-child {
+    margin-bottom: 0;
+}
+
+.visimisiCards .misi li::marker {
+    color: var(--mocha-color);
+}
+
+.visimisiCards .misi li span {
+    display: block;
+    color: var(--cream-color);
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 2px;
+}
+
+/* MOBILE */
+@media screen and (max-width: 768px) {
+    .visimisiSection {
+        padding: 35px 25px;
+        gap: 18px;
+    }
+
+    .visimisiHeader h2 {
+        font-size: 24px;
+    }
+
+    .visimisiImage {
+        height: 220px;
+    }
+
+    .visimisiImage .imageCaption {
+        left: 20px;
+        right: 20px;
+        bottom: 20px;
+    }
+
+    .imageCaption h3 {
+        font-size: 19px;
+    }
+
+    .visimisiCards {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .visimisiCards .visi,
+    .visimisiCards .misi {
         padding: 25px;
     }
 
-    .ceritaSection h2{
-        text-align: center;
-        font-size: 25px;
-        display: flex;
-        flex-direction: column;
-        align-items: center;
-    }
-
-    .ceritaSection .card{
-        display: grid;
-        grid-template-columns: repeat(1, minmax(0, 1fr));
-    }
-
-    .ceritaSection .card img{
-        height: 100%;
-    }
-
-    .ceritaSection .card .text{
-        padding: 30px;
-    }
-
-    .ceritaSection .card img:nth-of-type(1){
-        border-radius: 30px 0 55px 0;
-    }
-    .ceritaSection .card img:nth-of-type(2){
-        border-radius: 55px 0 55px 0;
-    }
-    .ceritaSection .card img:nth-of-type(3){
-        border-radius: 55px 0 55px 0;
-    }
-
-    .ceritaSection .card .text:nth-of-type(1){
-        border-radius: 0 55px 0 55px;
-
-        h3{
-            margin-bottom: 10px;
-        }
-
-        p{
-            text-align: justify;
-        }
-    }
-    .ceritaSection .card .text:nth-of-type(2){
-        border-radius: 0 55px 0 50px;
-
-        h3{
-            color: var(--mocha-color);
-            text-align: center;
-        }
-
-        p{
-            text-align: center;
-        }
-    }
-    .ceritaSection .card .text:nth-of-type(3){
-        border-radius: 0 55px 30px 20px;
-
-        h3{
-            color: var(--mocha-color);
-            text-align: center;
-        }
-
-        p{
-            text-align: center;
-        }
+    .visimisiCards .visi h3,
+    .visimisiCards .misi h3 {
+        font-size: 22px;
     }
 }
 
-/* =================================== Visi Misi Section =============================================== */
-.visimisiSection{
-    padding: 80px;
-    display: flex;
-    gap: 20px;
-}
-
-.visimisiSection .visimisiCard {
-    display: flex;
-    flex-direction: column;
-    gap: 20px;
-    flex: 1;
-}
-
-.visimisiSection .visimisiCard .visi{
-    border-radius: 0 0 0 50px;
-    padding: 30px;
-    height: 50%;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    background:#3b29239e ;
-
-    h2{
-        color: var(--mocha-color);
-    }
-
-    p{
-        text-align: start;
-        font-weight: 400;
-        font-size: 13.5px;
-        color: var(--cream-color);
-
-    }
-}
-.visimisiSection .visimisiCard .misi{
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    border-radius: 0 50px 0 50px;
-    padding: 30px;
-    height: 100%;
-    background:#3b29239e ;
-
-    h2{
-        color: var(--mocha-color);
-    }
-
-    li{
-        margin-left: 20px;
-        text-align: start;
-        font-weight: 400;
-        font-size: 13.5px;
-        color: var(--cream-color);
-    }
-    li::marker {
-        color: var(--mocha-color);
-    }
-
-    span{
-        color: var(--mocha-color);
-        font-weight: 600;
-    }
-}
-
-.visimisiSection img {
-    width: 50%;
-    height: fit-content;
-}
-
-@media screen and (max-width: 768px){
-    .visimisiSection{
-        padding: 25px;
-        flex-direction: column;
-    }
-    .visimisiSection img {
-        width: 100%;
-    }
-}
 
 /* ================================= sumber daya ============================================ */
-.sumberdayaSection{
-    padding: 80px;
-    margin-top: -100px;
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-}
-
-.sumberdayaSection img:nth-of-type(1){
-    border-radius: 30px 0 30px 0;
-    height: 85%;
-    width: 100%;
-    align-self: end;
-}
-.sumberdayaSection img:nth-of-type(2){
-    height: 30%;
-    width: 100%;
-    border-radius: 60px 0 35px 0;
-}
-
-.sumberdayaSection .sumberDaya:nth-of-type(1){
-    border: 0 0 60px 0;
-    display: flex;
-    flex-direction: column;
-    justify-content: end;
-    gap: 10px;
-    align-self: end;
-    height: 100%;
-    
-    h2{
-        position: relative;
-        color: var(--cream-color);
-        font-size: 30px;
-        font-weight: 600;
-        margin-left: 20px;
-        /* margin-bottom: 20px; */
-    }
-    h2::after{
-        content: "";
-        display: flex;
-        width:170px;
-        height: 3px;
-        background: var(--mocha-color);
-        border-radius: 2px;
-    }
-
-    div{
-        display: flex;
-        flex-direction: column;
-        justify-content: center;
-        align-items: center;
-        gap: 10px;
-        border-radius: 0 0 60px 10px;
-        height: 70%;
-        padding: 33px 20px;
-        background: #3b29239e;
-    }
-
-    div img{
-        display: block;
-        width: 50px;
-        height: 50px;
-        object-fit: contain;
-        margin: 0 auto;
-    }
-    div h3{
-        background: var(--mocha-color);
-        color: var(--cream-color);
-        width: fit-content;
-        padding: 5px 10px;
-    }
-    div p{
-        text-align: center;
-        color: var(--cream-color);
-        font-size: 12px;
-    }
-}
-
-.sumberdayaSection .sumberDaya:nth-of-type(2){
-        display: flex;
-        flex-direction: column;
-        justify-content: center;
-        align-items: center;
-        gap: 10px;
-        border-radius: 0 0 60px 10px;
-        padding: 20px;
-        height: 70%;
-        background: #3b29239e;
-        align-self: end;
-
-    img{
-        display: block;
-        width: 50px;
-        height: 50px;
-        object-fit: contain;
-        margin: 0 auto;
-    }
-    h3{
-        background: var(--mocha-color);
-        color: var(--cream-color);
-        width: fit-content;
-        padding: 5px 10px;
-    }
-    p{
-        text-align: center;
-        color: var(--cream-color);
-        font-size: 12px;
-    }
-}
-
-.sumberdayaSection .sumberDaya:nth-of-type(3){
-        display: flex;
-        flex-direction: column;
-        justify-content: center;
-        align-items: center;
-        gap: 10px;
-        border-radius: 0 0 0 50px;
-        padding: 20px;
-        height: 30%;
-        background: #3b29239e;
-
-    img{
-        display: block;
-        width: 50px;
-        height: 50px;
-        object-fit: contain;
-        margin: 0 auto;
-    }
-    h3{
-        background: var(--mocha-color);
-        color: var(--cream-color);
-        width: fit-content;
-        padding: 5px 10px;
-    }
-    p{
-        text-align: center;
-        color: var(--cream-color);
-        font-size: 12px;
-    }
-}
-
-.sumberdayaSection .sumberDaya:nth-of-type(4){
-        display: flex;
-        flex-direction: column;
-        justify-content: center;
-        align-items: center;
-        gap: 10px;
-        border-radius: 60px 0 0 20px;
-        padding: 20px;
-        height: 30%;
-        background: #3b29239e;
-
-    img{
-        display: block;
-        width: 50px;
-        height: 50px;
-        object-fit: contain;
-        margin: 0 auto;
-    }
-    h3{
-        background: var(--mocha-color);
-        color: var(--cream-color);
-        width: fit-content;
-        padding: 5px 10px;
-    }
-    p{
-        text-align: center;
-        color: var(--cream-color);
-        font-size: 12px;
-    }
-}
-
-@media screen and (max-width: 768px){
-    .sumberdayaSection{
-        padding: 120px 25px 25px 25px;
-        display: grid;
-        grid-template-columns: repeat(1, 1fr);
-        gap: 10px;
-    }
-
-    .sumberdayaSection img{
-        display: none;
-    }
-
-    .sumberdayaSection .sumberDaya:nth-of-type(1){
-        h2{
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            font-size: 25px;
-        }
-        div{
-            border-radius: 10px;
-            height: 100%;
-            padding: 20px;
-        }
-    }
-    .sumberdayaSection .sumberDaya:nth-of-type(2){
-        border-radius: 10px;
-        height: 100%;
-    }
-    .sumberdayaSection .sumberDaya:nth-of-type(3){
-        border-radius: 10px;
-        height: 100%;
-    }
-    .sumberdayaSection .sumberDaya:nth-of-type(4){
-        border-radius: 10px;
-        height: 100%;
-    }
-
-}
-
-/* ================================= tim daya ============================================ */
-.timSection{
-    display: flex;
-    flex-direction: column;
-    padding: 0 80px 80px 80px;
-    margin-top: -550px;
-}
-
-.timSection h2{
+.sumberdayaSection {
     position: relative;
+    padding: 40px 70px;
+    background: var(--bgBlack-color);
+}
+
+.sumberdayaSection .sumberdayaHeader {
+    max-width: 650px;
+    margin: 0 auto 45px;
+    text-align: center;
+}
+
+.sumberdayaSection .sumberdayaHeader span {
+    display: inline-block;
+    color: var(--mocha-color);
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 3px;
+    margin-bottom: 10px;
+}
+
+.sumberdayaSection .sumberdayaHeader h2 {
     color: var(--cream-color);
     font-size: 30px;
     font-weight: 600;
-    margin-bottom: 30px;
+    margin-bottom: 15px;
 }
-.timSection h2::after{
+
+.sumberdayaSection .sumberdayaHeader h2::after {
     content: "";
     display: block;
-    width:170px;
+    width: 90px;
     height: 3px;
     background: var(--mocha-color);
-    border-radius: 2px;
+    border-radius: 10px;
+    margin: 12px auto 0;
+}
+
+.sumberdayaSection .sumberdayaHeader p {
+    color: var(--cream-color);
+    font-size: 14px;
+    line-height: 1.8;
+    opacity: .75;
+}
+
+.sumberdayaSection .sumberdayaContainer {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: stretch;
+    gap: 20px;
+
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.sumberdayaSection .sumberDaya {
+    display: flex;
+    flex: 1 1 calc(25% - 20px);
+    flex-direction: column;
+    align-items: center;
+
+    min-width: 0;
+    min-height: 340px;
+
+    padding: 30px 22px;
+
+    background: #3b29239e;
+    border: 1px solid #ffffff12;
+    border-radius: 20px;
+
+    text-align: center;
+
+    transition: transform .3s ease,
+                background .3s ease,
+                border-color .3s ease;
+}
+
+/* Hover */
+.sumberdayaSection .sumberDaya:hover {
+    transform: translateY(-7px);
+    background: #49332a;
+    border-color: var(--mocha-color);
+}
+
+.sumberdayaSection .sumberdayaIcon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 65px;
+    height: 65px;
+
+    background: var(--cream-color);
+    border-radius: 18px;
+
+    margin-bottom: 20px;
+}
+
+.sumberdayaSection .sumberdayaIcon img {
+    display: block;
+    width: 38px;
+    height: 38px;
+    object-fit: contain;
+}
+
+.sumberdayaSection .sumberDaya h3 {
+    color: var(--cream-color);
+    font-size: 17px;
+    font-weight: 600;
+    margin-bottom: 12px;
+}
+
+.sumberdayaSection .sumberDaya h4 {
+    color: var(--mocha-color);
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.sumberdayaSection .sumberDaya h4 span {
+    font-size: 13px;
+    font-weight: 500;
+}
+
+.sumberdayaSection .sumberDaya p {
+    color: var(--cream-color);
+    font-size: 12.5px;
+    font-weight: 400;
+    line-height: 1.8;
+    opacity: .8;
+    margin-top: auto;
+}
+
+@media screen and (max-width: 900px) {
+
+    .sumberdayaSection {
+        padding: 60px 35px;
+    }
+
+    .sumberdayaSection .sumberDaya {
+        flex: 1 1 calc(50% - 20px);
+        min-height: 320px;
+    }
+
+}
+
+@media screen and (max-width: 600px) {
+
+    .sumberdayaSection {
+        padding: 50px 25px;
+    }
+
+    .sumberdayaSection .sumberdayaHeader {
+        margin-bottom: 30px;
+    }
+
+    .sumberdayaSection .sumberdayaHeader h2 {
+        font-size: 24px;
+    }
+
+    .sumberdayaSection .sumberdayaHeader p {
+        font-size: 13px;
+    }
+
+    .sumberdayaSection .sumberdayaContainer {
+        gap: 15px;
+    }
+
+    .sumberdayaSection .sumberDaya {
+        flex: 1 1 100%;
+        min-height: 0;
+        padding: 25px;
+    }
+
+    .sumberdayaSection .sumberdayaIcon {
+        width: 55px;
+        height: 55px;
+        margin-bottom: 15px;
+    }
+
+    .sumberdayaSection .sumberdayaIcon img {
+        width: 32px;
+        height: 32px;
+    }
+
+    .sumberdayaSection .sumberDaya h3 {
+        font-size: 16px;
+    }
+
+    .sumberdayaSection .sumberDaya h4 {
+        font-size: 28px;
+    }
+
+    .sumberdayaSection .sumberDaya p {
+        font-size: 12.5px;
+        margin-top: 0;
+    }
+
+}
+
+
+/* ================================= tim daya ============================================ */
+.timSection {
+    display: flex;
+    flex-direction: column;
+    padding: 40px 70px 80px;
+    background: var(--bgBlack-color);
+}
+
+.timSection .timHeader {
+    max-width: 650px;
+    margin: 0 auto 40px;
+    text-align: center;
+}
+
+.timSection .timHeader span {
+    display: inline-block;
+    color: var(--mocha-color);
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 3px;
+    margin-bottom: 10px;
+}
+
+.timSection .timHeader h2 {
+    color: var(--cream-color);
+    font-size: 30px;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+.timSection .timHeader h2::after {
+    content: "";
+    display: block;
+    width: 90px;
+    height: 3px;
+    background: var(--mocha-color);
+    border-radius: 10px;
+    margin: 12px auto 0;
+}
+
+.timSection .timHeader p {
+    color: var(--cream-color);
+    font-size: 14px;
+    line-height: 1.8;
+    opacity: .75;
 }
 
 .timSection .tim {
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap: 10px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: stretch;
+    gap: 20px;
+
+    max-width: 1200px;
+    width: 100%;
+    margin: 0 auto;
 }
 
 .timSection .tim .card {
     display: flex;
     flex-direction: column;
-    align-items: center;
-    gap: 10px;
-    width: 100%;
-    border-radius: 5px;
+    flex: 1 1 calc(25% - 20px);
+
+    min-width: 0;
+    max-width: calc(25% - 15px);
+
     background: #3b29239e;
-    box-shadow: 2px 2px 10px #00000045;
-    transform: translateY(0);
-    transition: all .5s ease;
+    border: 1px solid #ffffff12;
+    border-radius: 15px;
+    overflow: hidden;
+
+    box-shadow: 0 4px 12px #00000025;
+
+    transition: transform .3s ease,
+                border-color .3s ease,
+                box-shadow .3s ease;
 }
+
+/* Hover */
 .timSection .tim .card:hover {
-    transform: translateY(-4px);
-    box-shadow: 4px 4px 10px #00000045;
+    transform: translateY(-6px);
+    border-color: var(--mocha-color);
+    box-shadow: 0 10px 20px #00000035;
 }
 
-.timSection .tim .card img{
-    border-radius: 5px 5px 0 0;
+.timSection .tim .card img {
+    display: block;
     width: 100%;
-    height: 80%;
+    aspect-ratio: 4 / 5;
+    object-fit: cover;
+    object-position: center;
+    transition: transform .4s ease;
 }
 
-.timSection .tim .card .info{
-    padding: 10px;
-    h3{
-        color: var(--cream-color);
-        text-align: center;
-    }
-    h4{
-        color: var(--mocha-color);
-        text-align: center;
-    }
+.timSection .tim .card:hover img {
+    transform: scale(1.04);
 }
 
-@media screen and (max-width: 768px){
-    .timSection{
-        margin-top: -50px;
-        padding: 80px 25px 25px 25px;
+.timSection .tim .card .info {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 6px;
+
+    flex: 1;
+    min-height: 85px;
+    padding: 15px 10px;
+    text-align: center;
+}
+
+.timSection .tim .card .info h3 {
+    color: var(--cream-color);
+    font-size: 15px;
+    font-weight: 600;
+    line-height: 1.5;
+}
+
+.timSection .tim .card .info h4 {
+    color: var(--mocha-color);
+    font-size: 12px;
+    font-weight: 500;
+}
+
+@media screen and (max-width: 600px) {
+
+    .timSection {
+        padding: 50px 25px;
     }
 
-    .timSection h2{
-        font-size: 25px;
-        display: flex;
-        flex-direction: column;
-        align-items: center;
-        margin-bottom: 20px;
+    .timSection .timHeader {
+        margin-bottom: 30px;
+    }
+
+    .timSection .timHeader h2 {
+        font-size: 24px;
+    }
+
+    .timSection .timHeader p {
+        font-size: 13px;
     }
 
     .timSection .tim {
-        display: grid;
-        grid-template-columns: repeat(2, 1fr);
-        gap: 10px;
+        gap: 12px;
     }
 
-    .timSection .tim .card .info{
-        padding: 10px;
-        h3{
-            font-size: 12px;
-        }
-        h4{
-            font-size: 10px;
-        }
+    .timSection .tim .card {
+        flex: 1 1 calc(50% - 12px);
+        max-width: calc(50% - 6px);
+        border-radius: 12px;
     }
+
+    .timSection .tim .card .info {
+        min-height: 75px;
+        padding: 10px 5px;
+        gap: 4px;
+    }
+
+    .timSection .tim .card .info h3 {
+        font-size: 12px;
+    }
+
+    .timSection .tim .card .info h4 {
+        font-size: 11px;
+    }
+
 }

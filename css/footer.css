@@ -50,6 +50,15 @@
     font-size: 14px;
     opacity: 50%;
 }
+.jamFooter {
+    display: grid;
+    grid-template-columns: 65px auto;
+    row-gap: 5px;
+    color: var(--cream-color);
+    font-weight: 300;
+    font-size: 14px;
+    opacity: 50%;
+}
 .footerSection .footerTop .menuFooter:nth-child(4) a{
     display: flex;
     gap: 10px;
@@ -149,10 +158,10 @@
     }
 
     .footerSection .footerTop .title h2{
-        margin-bottom: 10px;
+        margin-bottom: 5px;
         color: var(--cream-color);
         font-weight: bold;
-        font-size: 30px;
+        font-size: 25px;
     }
     .footerSection .footerTop .title p{
         text-align: justify;
