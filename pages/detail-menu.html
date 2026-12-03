@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- link css -->
+    <link rel="stylesheet" href="../css/navbar.css">
+    <link rel="stylesheet" href="../css/detailMenu.css">
+    <link rel="stylesheet" href="../css/footer.css">
+
+    <!-- bootstrap icon -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <title>Detail - SavorBrise.</title>
+</head>
+
+<body>
+
+    <!-- navbar -->
+    <header id="navbarSection" class="navbarSection">
+        <!-- logo -->
+        <div class="logo">
+            <a href="../Index.html">SavorBrise.</a>
+        </div>
+
+        <!-- menu utama -->
+        <ul class="menu" id="menu">
+            <li><a href="../Index.html">Beranda</a></li>
+            <li><a href="Tentang.html">Tentang</a></li>
+            <li><a href="Menu.html">Menu</a></li>
+            <li><a href="Kontak.html">Kontak</a></li>
+        </ul>
+
+        <!-- menu icon -->
+        <div class="menuIcon">
+            <a href="Keranjang.html" class="iconKeranjang">
+                <i class="bi bi-basket"></i>
+                <span class="indikatorKeranjang" id="indikatorKeranjang"></span>
+            </a>
+        </div>
+
+        <button class="closeMenu" id="closeMenu"><i class="bi bi-x-lg"></i></button>
+        <button class="hamburger" id="hamburger"><i class="bi bi-list"></i></button>
+    </header>
+
+    <main>
+
+        <section class="detailSection">
+            <div class="judulDetail">
+                <a href="Menu.html" class="kembali">
+                    <i class="bi bi-chevron-left"></i>
+                </a>
+                <h2>Detail Menu</h2>
+            </div>
+
+            <div class="detailContainer">
+
+                <div class="detailGambar">
+                    <img id="detailImg" src="" alt="">
+                </div>
+
+                <div class="detailInfo">
+                    <h1 id="detailNama">Memuat menu...</h1>
+
+                    <p class="deskripsi" id="detailDeskripsi"></p>
+
+                    <div class="detailHarga">
+                        <span><b>Stok:</b> <span id="detailStok">-</span></span>
+                        <span><b>Harga:</b> <span id="detailHarga">-</span></span>
+                        <span><b>Kategori:</b> <span id="detailKategori">-</span></span>
+                    </div>
+
+                    <button class="btnCart" id="btnTambahKeranjang" type="button">
+                        <i class="bi bi-basket"></i>
+                        <span>Keranjang</span>
+                    </button>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- menu lainnya -->
+        <section id="menuLainnyaSection" class="menuLainnyaSection">
+            <div class="menuPageTittle">
+                <h2>Menu Lainnya</h2>
+            </div>
+
+            <div id="menuLainnya" class="menuLainnya">
+                <div class="menuCard">
+                    <img src="assets/menu/ice.png" alt="Coffee Latte">
+                    <div class="infoMenu">
+                        <h3>Coffee Latte</h3>
+                        <p>Kopi Latte Lembut Dimulut Dengan Aroma Kopi Robusta.</p>
+                        <div class="menuBottom">
+                            <h4>Rp 15.000</h4>
+                            <button class="btnCart" type="button">
+                                <i class="bi bi-basket"></i> <span>Keranjang</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Link untuk seluruh card -->
+                    <a href="detail-menu.html" class="cardLink" aria-label="Lihat detail Coffee Latte">
+                    </a>
+                </div>
+                <div class="menuCard">
+                    <img src="assets/menu/waffle.png" alt="Coffee Latte">
+                    <div class="infoMenu">
+                        <h3>Coffee Latte</h3>
+                        <p>Kopi Latte Lembut Dimulut Dengan Aroma Kopi Robusta.</p>
+                        <div class="menuBottom">
+                            <h4>Rp 15.000</h4>
+                            <button class="btnCart" type="button">
+                                <i class="bi bi-basket"></i> <span>Keranjang</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Link untuk seluruh card -->
+                    <a href="detail-menu.html" class="cardLink" aria-label="Lihat detail Coffee Latte">
+                    </a>
+                </div>
+                <div class="menuCard">
+                    <img src="assets/menu/ice.png" alt="Coffee Latte">
+                    <div class="infoMenu">
+                        <h3>Coffee Latte</h3>
+                        <p>Kopi Latte Lembut Dimulut Dengan Aroma Kopi Robusta.</p>
+                        <div class="menuBottom">
+                            <h4>Rp 15.000</h4>
+                            <button class="btnCart" type="button">
+                                <i class="bi bi-basket"></i> <span>Keranjang</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Link untuk seluruh card -->
+                    <a href="detail-menu.html" class="cardLink" aria-label="Lihat detail Coffee Latte">
+                    </a>
+                </div>
+                <div class="menuCard">
+                    <img src="assets/menu/waffle.png" alt="Coffee Latte">
+                    <div class="infoMenu">
+                        <h3>Coffee Latte</h3>
+                        <p>Kopi Latte Lembut Dimulut Dengan Aroma Kopi Robusta.</p>
+                        <div class="menuBottom">
+                            <h4>Rp 15.000</h4>
+                            <button class="btnCart" id="btnTambahKeranjang" type="button">
+                                <i class="bi bi-basket"></i>
+                                <span>Keranjang</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Link untuk seluruh card -->
+                    <a href="detail-menu.html" class="cardLink" aria-label="Lihat detail Coffee Latte">
+                    </a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- footer section -->
+    <footer id="footerSection" class="footerSection">
+        <div class="footerTop">
+            <div class="title">
+                <h2>SavorBrise.</h2>
+                <p>BRISE Polije adalah fasilitas modern terintegrasi milik Politeknik Negeri Jember yang
+                    menggabungkan konsep kafe estetik, tempat nugas (coworking), dan layanan cuci kendaraan (car
+                    wash) dalam satu lokasi.</p>
+            </div>
+            <div class="menuFooter">
+                <h3>Navigasi</h3>
+                <a href="../index.html">Beranda</a>
+                <a href="Tentang.html">Tentang</a>
+                <a href="Menu.html">Menu</a>
+                <a href="Kontak.html">Kontak</a>
+            </div>
+            <div class="menuFooter">
+                <h3>Kontak</h3>
+                <a href="https://www.google.com/maps/search/?api=1&query=Jl.+Mastrip,+Sumbersari,+Jember"
+                    target="_blank" rel="noopener noreferrer"><i class="bi bi-geo-alt"></i><span>Jl. Mastrip,
+                        Sumbersari, Jember</span></a>
+                <a href="mailto:Brise@gmail.com"><i class="bi bi-envelope"></i><span>Brise@gmail.com</span></a>
+                <a href="tel:+6285151947909"><i class="bi bi-telephone"></i><span>+62 851-5194-7909</span></a>
+                <a href="https://www.instagram.com/thisisbrise/" target="_blank" rel="noopener noreferrer"><i
+                        class="bi bi-instagram"></i> <span>@thisisbrise</span> </a>
+                <a href="https://www.tiktok.com/@thisisbrise" target="_blank" rel="noopener noreferrer"><i
+                        class="bi bi-tiktok"></i><span>@thisisbrise</span></a>
+                <a href="Kontak.html"><i class="bi bi-clock"></i><span>Kamis, 08.00 - 21.00</span></a>
+            </div>
+            <div class="menuFooter">
+                <h3>Pencarian Cepat</h3>
+
+                <form class="search-box" action="Menu.html" method="GET">
+                    <input type="search" name="search" placeholder="Cari menu...">
+                    <button type="submit">
+                        <i class="bi bi-search"></i>
+                    </button>
+                </form>
+            </div>
+        </div>
+        <div id="footerBottom" class="footerBottom">
+            <hr>
+            <h2>Design By <span>Bakso Neon</span></h2>
+        </div>
+    </footer>
+
+    <script src="../js/navbar.js"></script>
+    <script src="../js/cart.js"></script>
+    <script src="../js/detailMenu.js"></script>
+</body>
+
+</html>

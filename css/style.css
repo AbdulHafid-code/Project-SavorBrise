@@ -189,68 +189,11 @@ body {
     display: block;
 }
 
-.katalogSection .kategoriMenu{
-    display: flex;
-    justify-content: space-between;
-    gap: 10px;
-    width: 100%;
-}
-
-.katalogSection .kategoriMenu .kategoriCard{
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    background: var(--beige-color);
-    color: var(--exspreso-color);
-    border-radius: 10px;
-    width: 140px;
-    height: 140px;
-    transform: scale(1);
-    transition: all .3s ease;
-}
-
-.katalogSection .kategoriMenu .kategoriCard:hover{
-    transform: scale(1.05);
-    background: var(--cream-color);
-}
-
-.katalogSection .kategoriMenu .kategoriCard img{
-    width: 70%;
-    height: 70%;
-}
-.katalogSection .kategoriMenu .kategoriCard h3{
-    font-size: 15px;
-    font-weight: 500;
-}
-
 @media screen and (max-width: 768px) {
 
     .katalogSection {
         padding: 25px;
         gap: 20px;
-    }
-
-    .katalogSection .kategoriMenu {
-        display: flex;
-        gap: 10px;
-        overflow-x: auto;
-        padding: 5px 25px;
-        width: calc(100% + 50px);
-        margin-left: -25px;
-    }
-
-    .katalogSection .kategoriMenu .kategoriCard {
-        /* width: 90px; */
-        height: 90px;
-        min-width: 90px;
-        /* flex-shrink: 0; */
-        padding: 5px;
-    }
-
-    .katalogSection .kategoriMenu .kategoriCard h3 {
-        font-size: 10px;
-        font-weight: 500;
     }
 }
 
@@ -378,7 +321,7 @@ body {
     z-index: 3;
     pointer-events: auto;
     align-self: center;
-    padding: 8px 40%;
+    padding: 8px 30%;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -448,7 +391,7 @@ body {
     }
 
     .menuSection .menuUnggulan .menuCard .infoMenu .menuBottom .btnCart {
-        padding: 8px 30%;
+        padding: 8px 20%;
     }
 }
 

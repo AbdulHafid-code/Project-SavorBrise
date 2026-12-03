@@ -12,7 +12,7 @@
 
     <!-- bootstrap icon -->
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
-    <title>Beranda - SavorBrise.</title>
+    <title>Menu - SavorBrise.</title>
 </head>
 
 <body>
@@ -34,9 +34,10 @@
 
         <!-- menu icon -->
         <div class="menuIcon">
-            <a href="Keranjang.html"><i class="bi bi-basket"></i></a>
-            <a href="riwayat"><i class="bi bi-clipboard"></i></a>
-            <a href="profil"><i class="bi bi-person-circle"></i></a>
+            <a href="Keranjang.html" class="iconKeranjang">
+                <i class="bi bi-basket"></i>
+                <span class="indikatorKeranjang" id="indikatorKeranjang"></span>
+            </a>
         </div>
 
         <button class="closeMenu" id="closeMenu"><i class="bi bi-x-lg"></i></button>
@@ -57,57 +58,114 @@
         <!-- search dan kataloh menu section -->
         <section id="katalogSection" class="katalogSection">
             <!-- search -->
-            <form class="searchBox" action="Menu.html" method="GET">
+            <form class="searchBox" id="formSearch" action="Menu.html" method="GET">
                 <i class="bi bi-search"></i>
-                <input type="search" placeholder="Telusuri Menu...">
+                <input type="search" id="searchMenu" name="search" placeholder="Telusuri Menu...">
                 <button type="submit">
                     Cari
                 </button>
             </form>
 
             <!-- katalog -->
+
             <div id="kategoriMenu" class="kategoriMenu">
-                <div class="kategoriCard">
-                    <img src="../assets/kategori/coffee.svg" alt="Coffee">
-                    <h3>Coffee</h3>
+
+                <div class="kategoriCard aktif" data-kategori="Semua">
+                    <i class="bi bi-grid"></i>
+                    <h3>Semua Menu</h3>
                 </div>
 
-                <div class="kategoriCard">
-                    <img src="../assets/kategori/non-coffee.svg" alt="">
-                    <h3>Non-Coffee</h3>
+                <div class="kategoriCard" data-kategori="Coffee Series">
+                    <i class="bi bi-cup-hot"></i>
+                    <h3>Coffee Series</h3>
                 </div>
 
-                <div class="kategoriCard">
-                    <img src="../assets/kategori/bakery.svg" alt="">
-                    <h3>Bakery</h3>
+                <div class="kategoriCard" data-kategori="Chocolate Series">
+                    <i class="bi bi-cup"></i>
+                    <h3>Chocolate Series</h3>
                 </div>
 
-                <div class="kategoriCard">
-                    <img src="../assets/kategori/dessert.svg" alt="">
-                    <h3>Dessert</h3>
+                <div class="kategoriCard" data-kategori="Milky Series">
+                    <i class="bi bi-cup-straw"></i>
+                    <h3>Milky Series</h3>
                 </div>
 
-                <div class="kategoriCard">
-                    <img src="../assets/kategori/sandwich.svg" alt="Sandwich">
-                    <h3>Sandwich</h3>
+                <div class="kategoriCard" data-kategori="Juice Series">
+                    <i class="bi bi-droplet"></i>
+                    <h3>Juice Series</h3>
                 </div>
 
-                <div class="kategoriCard">
-                    <img src="../assets/kategori/snack.svg" alt="Snacks">
+                <div class="kategoriCard" data-kategori="Signature Brise">
+                    <i class="bi bi-stars"></i>
+                    <h3>Signature Brise</h3>
+                </div>
+
+                <div class="kategoriCard" data-kategori="Tea Series">
+                    <i class="bi bi-cup-hot"></i>
+                    <h3>Tea Series</h3>
+                </div>
+
+                <div class="kategoriCard" data-kategori="Snacks">
+                    <i class="bi bi-egg-fried"></i>
                     <h3>Snacks</h3>
                 </div>
 
-                <div class="kategoriCard">
-                    <img src="../assets/kategori/main-course.svg" alt="Main Course">
-                    <h3>Main Course</h3>
+                <div class="kategoriCard" data-kategori="Donuts Series">
+                    <i class="bi bi-circle"></i>
+                    <h3>Donuts Series</h3>
                 </div>
+
+                <div class="kategoriCard" data-kategori="Cake Series">
+                    <i class="bi bi-cake2"></i>
+                    <h3>Cake Series</h3>
+                </div>
+
+                <div class="kategoriCard" data-kategori="Rice Bowl Series">
+                    <i class="bi bi-bowl-rice"></i>
+                    <h3>Rice Bowl Series</h3>
+                </div>
+
+                <div class="kategoriCard" data-kategori="Burger Series">
+                    <i class="bi bi-list"></i>
+                    <h3>Burger Series</h3>
+                </div>
+
+                <div class="kategoriCard" data-kategori="Spaghetti Series">
+                    <i class="bi bi-fork-knife"></i>
+                    <h3>Spaghetti Series</h3>
+                </div>
+
+                <div class="kategoriCard" data-kategori="Noodle Series">
+                    <i class="bi bi-egg"></i>
+                    <h3>Noodle Series</h3>
+                </div>
+
+                <div class="kategoriCard" data-kategori="Iga Series">
+                    <i class="bi bi-fire"></i>
+                    <h3>Iga Series</h3>
+                </div>
+
+                <div class="kategoriCard" data-kategori="Fried Rice Series">
+                    <i class="bi bi-bowl-hot"></i>
+                    <h3>Fried Rice Series</h3>
+                </div>
+
+                <div class="kategoriCard" data-kategori="Pastry & Cake">
+                    <i class="bi bi-cookie"></i>
+                    <h3>Pastry & Cake</h3>
+                </div>
+
             </div>
+
         </section>
 
         <!-- daftar menu section -->
         <section id="daftarMenu" class="daftarMenu">
-            
+            <!-- isi menu menu -->
         </section>
+
+        <!-- pagination -->
+        <div id="pagination" class="pagination"></div>
     </main>
 
     <!-- footer section -->
@@ -125,16 +183,6 @@
                 <a href="Tentang.html">Tentang</a>
                 <a href="Menu.html">Menu</a>
                 <a href="Kontak.html">Kontak</a>
-            </div>
-            <div class="menuFooter">
-                <h3>Kategori</h3>
-                <a href="Menu.html">Caffee</a>
-                <a href="Menu.html">Non-Caffee</a>
-                <a href="Menu.html">Bakery</a>
-                <a href="Menu.html">Dessert</a>
-                <a href="Menu.html">Sandwich</a>
-                <a href="Menu.html">Snacks</a>
-                <a href="Menu.html">Main Course</a>
             </div>
             <div class="menuFooter">
                 <h3>Kontak</h3>
@@ -167,6 +215,7 @@
     </footer>
 
     <script src="../js/navbar.js"></script>
+    <script src="../js/cart.js"></script>
     <script src="../js/menu.js"></script>
 </body>
 

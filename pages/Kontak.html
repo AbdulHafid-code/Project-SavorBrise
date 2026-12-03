@@ -12,7 +12,7 @@
 
     <!-- bootstrap icon -->
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
-    <title>Beranda - SavorBrise.</title>
+    <title>Kontak - SavorBrise.</title>
 </head>
 
 <body>
@@ -34,9 +34,10 @@
 
         <!-- menu icon -->
         <div class="menuIcon">
-            <a href="Keranjang.html"><i class="bi bi-basket"></i></a>
-            <a href="riwayat"><i class="bi bi-clipboard"></i></a>
-            <a href="profil"><i class="bi bi-person-circle"></i></a>
+            <a href="Keranjang.html" class="iconKeranjang">
+                <i class="bi bi-basket"></i>
+                <span class="indikatorKeranjang" id="indikatorKeranjang"></span>
+            </a>
         </div>
 
         <button class="closeMenu" id="closeMenu"><i class="bi bi-x-lg"></i></button>
@@ -46,7 +47,7 @@
     <main>
 
         <!-- header kontak -->
-        <section id="kontakSection" class="kontakSection" style="text-align: center;">
+        <section id="kontakSection" class="kontakSection">
             <h1>Kontak Kami</h1>
             <h3>SavorBrise. - Nikmati Setiap <span style="color: var(--mocha-color);">Rasa</span>, Ciptakan <span
                     style="color: var(--beige-color);">Cerita</span>.</h3>
@@ -156,16 +157,6 @@
                 <a href="Kontak.html">Kontak</a>
             </div>
             <div class="menuFooter">
-                <h3>Kategori</h3>
-                <a href="Menu.html">Caffee</a>
-                <a href="Menu.html">Non-Caffee</a>
-                <a href="Menu.html">Bakery</a>
-                <a href="Menu.html">Dessert</a>
-                <a href="Menu.html">Sandwich</a>
-                <a href="Menu.html">Snacks</a>
-                <a href="Menu.html">Main Course</a>
-            </div>
-            <div class="menuFooter">
                 <h3>Kontak</h3>
                 <a href="https://www.google.com/maps/search/?api=1&query=Jl.+Mastrip,+Sumbersari,+Jember"
                     target="_blank" rel="noopener noreferrer"><i class="bi bi-geo-alt"></i><span>Jl. Mastrip,
@@ -196,6 +187,7 @@
     </footer>
 
     <script src="../js/navbar.js"></script>
+    <script src="../js/cart.js"></script>
 </body>
 
 </html>

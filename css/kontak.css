@@ -28,13 +28,12 @@ body {
     position: relative;
     background-image: url("../assets/bgCoffee.jpg");
     background-size: cover;
-    background-position: center;
+    background-position: start;
     background-repeat: no-repeat;
     padding: 190px 80px;
     display: flex;
     flex-direction: column;
     justify-content: center;
-    align-items: center;
     gap: 15px;
     color: var(--cream-color);
 }
@@ -43,7 +42,6 @@ body {
     font-size: 60px;
     font-weight: 800;
     line-height: 65px;
-    z-index: 2;
 }
 
 .heroSection h3{
