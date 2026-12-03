@@ -3,7 +3,11 @@ const daftarPesanan = document.getElementById("daftarPesanan");
 const totalSubtotal = document.getElementById("totalSubtotal");
 const formCheckout = document.getElementById("formCheckout");
 
-// Menampilkan isi keranjang
+
+// ===================================
+// MENAMPILKAN ISI KERANJANG
+// ===================================
+
 function tampilkanKeranjang() {
 
     const keranjang = ambilKeranjang();
@@ -84,10 +88,14 @@ function tampilkanKeranjang() {
     // Menghitung subtotal
     totalSubtotal.textContent =
         formatRupiah(hitungTotalKeranjang());
+
 }
 
 
-// Event tombol jumlah dan hapus
+// ===================================
+// EVENT TOMBOL JUMLAH DAN HAPUS
+// ===================================
+
 daftarPesanan.addEventListener("click", function(event) {
 
     const tombol = event.target.closest("button");
@@ -151,18 +159,25 @@ formCheckout.addEventListener("submit", function(event) {
 
     // Validasi keranjang
     if (keranjang.length === 0) {
+
         alert("Keranjang masih kosong!");
         return;
+
     }
 
     // Mengambil informasi pemesan
     const nama = document.getElementById("nama").value.trim();
     const telepon = document.getElementById("telepon").value.trim();
+    const waktuPengambilan =
+        document.getElementById("waktuPengambilan").value;
     const catatan = document.getElementById("catatan").value.trim();
 
-    if (!nama || !telepon) {
-        alert("Silakan lengkapi informasi pemesan!");
+    // Validasi informasi pemesan
+    if (!nama || !telepon || !waktuPengambilan) {
+
+        alert("Silakan lengkapi informasi pemesanan!");
         return;
+
     }
 
     // Menghitung total
@@ -181,6 +196,9 @@ formCheckout.addEventListener("submit", function(event) {
 
     });
 
+    // Format waktu pengambilan
+    const waktuFormat = waktuPengambilan;
+
     // Membuat pesan WhatsApp
     const pesan =
 `Halo SavorBrise!
@@ -190,6 +208,7 @@ Saya ingin melakukan pemesanan.
 INFORMASI PEMESAN
 Nama: ${nama}
 Nomor Telepon: ${telepon}
+Waktu Pengambilan: ${waktuFormat}
 
 DAFTAR PESANAN
 ${daftarMenu}
@@ -209,7 +228,19 @@ Terima kasih!`;
     const urlWhatsApp =
         `https://wa.me/${nomorWhatsApp}?text=${encodeURIComponent(pesan)}`;
 
-    // Mengarahkan ke WhatsApp
+    // ===================================
+    // BERSIHKAN KERANJANG
+    // ===================================
+
+    simpanKeranjang([]);
+
+    // Perbarui tampilan keranjang
+    tampilkanKeranjang();
+
+    // Bersihkan form
+    formCheckout.reset();
+
+    // Arahkan ke WhatsApp
     window.location.href = urlWhatsApp;
 
 });

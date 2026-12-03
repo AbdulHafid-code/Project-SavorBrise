@@ -1,17 +1,86 @@
 
 const KEY_KERANJANG = "keranjangSavorBrise";
 
-// Mengambil data keranjang
+// Timer popup
+let timerPopup;
+
+
+// =====================================
+// MENGAMBIL DATA KERANJANG
+// =====================================
 function ambilKeranjang() {
+
     return JSON.parse(localStorage.getItem(KEY_KERANJANG)) || [];
+
 }
 
-// Menyimpan data keranjang
+
+// =====================================
+// MENYIMPAN DATA KERANJANG
+// =====================================
 function simpanKeranjang(data) {
+
     localStorage.setItem(KEY_KERANJANG, JSON.stringify(data));
+
+    updateIndikatorKeranjang();
+
 }
 
-// Menambahkan menu ke keranjang
+
+// =====================================
+// MENAMPILKAN POPUP BERHASIL
+// =====================================
+function tampilkanPopupBerhasil(namaMenu) {
+
+    let popup = document.getElementById("popupBerhasil");
+
+    // Buat popup jika belum tersedia
+    if (!popup) {
+
+        popup = document.createElement("div");
+        popup.id = "popupBerhasil";
+        popup.className = "popupBerhasil";
+
+        popup.innerHTML = `
+            <div class="popupIcon">
+                <i class="bi bi-check-lg"></i>
+            </div>
+
+            <div class="popupInfo">
+                <h3>Berhasil!</h3>
+                <p></p>
+            </div>
+        `;
+
+        document.body.appendChild(popup);
+
+    }
+
+    // Isi pesan popup
+    popup.querySelector(".popupInfo p").textContent =
+        namaMenu + " berhasil ditambahkan ke keranjang!";
+
+    // Tampilkan popup
+    popup.classList.remove("hide");
+    popup.classList.add("show");
+
+    // Hapus timer sebelumnya
+    clearTimeout(timerPopup);
+
+    // Hilangkan popup setelah 3 detik
+    timerPopup = setTimeout(() => {
+
+        popup.classList.remove("show");
+        popup.classList.add("hide");
+
+    }, 3000);
+
+}
+
+
+// =====================================
+// MENAMBAHKAN MENU KE KERANJANG
+// =====================================
 function tambahKeKeranjang(menu) {
 
     let keranjang = ambilKeranjang();
@@ -39,12 +108,18 @@ function tambahKeKeranjang(menu) {
 
     }
 
+    // Simpan perubahan keranjang
     simpanKeranjang(keranjang);
 
-    alert(menu.nama + " berhasil ditambahkan ke keranjang!");
+    // Tampilkan popup berhasil
+    tampilkanPopupBerhasil(menu.nama);
+
 }
 
-// Menghapus menu dari keranjang
+
+// =====================================
+// MENGHAPUS MENU DARI KERANJANG
+// =====================================
 function hapusDariKeranjang(id) {
 
     let keranjang = ambilKeranjang();
@@ -54,9 +129,13 @@ function hapusDariKeranjang(id) {
     );
 
     simpanKeranjang(keranjang);
+
 }
 
-// Mengubah jumlah menu
+
+// =====================================
+// MENGUBAH JUMLAH MENU
+// =====================================
 function ubahJumlahKeranjang(id, jumlahBaru) {
 
     let keranjang = ambilKeranjang();
@@ -68,26 +147,38 @@ function ubahJumlahKeranjang(id, jumlahBaru) {
     if (!menu) return;
 
     if (jumlahBaru <= 0) {
+
         hapusDariKeranjang(id);
         return;
+
     }
 
     menu.jumlah = jumlahBaru;
 
     simpanKeranjang(keranjang);
+
 }
 
-// Menghitung total harga
+
+// =====================================
+// MENGHITUNG TOTAL HARGA
+// =====================================
 function hitungTotalKeranjang() {
 
     const keranjang = ambilKeranjang();
 
     return keranjang.reduce((total, menu) => {
+
         return total + (menu.harga * menu.jumlah);
+
     }, 0);
+
 }
 
-// Format rupiah
+
+// =====================================
+// FORMAT RUPIAH
+// =====================================
 function formatRupiah(angka) {
 
     return "Rp " + Number(angka).toLocaleString("id-ID");
@@ -95,7 +186,9 @@ function formatRupiah(angka) {
 }
 
 
-// Menampilkan indikator keranjang
+// =====================================
+// UPDATE INDIKATOR KERANJANG
+// =====================================
 function updateIndikatorKeranjang() {
 
     const indikator = document.getElementById("indikatorKeranjang");
@@ -105,12 +198,23 @@ function updateIndikatorKeranjang() {
     const keranjang = ambilKeranjang();
 
     if (keranjang.length > 0) {
+
         indikator.style.display = "block";
+
     } else {
+
         indikator.style.display = "none";
+
     }
 
 }
 
-// Jalankan saat halaman dibuka
-updateIndikatorKeranjang();
+
+// =====================================
+// JALANKAN SAAT HALAMAN DIBUKA
+// =====================================
+document.addEventListener("DOMContentLoaded", function () {
+
+    updateIndikatorKeranjang();
+
+});

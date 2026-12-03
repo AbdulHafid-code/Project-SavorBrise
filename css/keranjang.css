@@ -118,6 +118,11 @@ body {
     box-shadow: 0 0 0 3px rgba(166, 107, 69, .12);
 }
 
+.formGroup input[type="time"] {
+    color-scheme: dark;
+    cursor: pointer;
+}
+
 /* ringkasan pesanan */
 .ringkasanPesanan h1 {
     padding-bottom: 20px;
