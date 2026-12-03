@@ -203,7 +203,7 @@ Mohon konfirmasi pesanan saya.
 Terima kasih!`;
 
     // Nomor WhatsApp tujuan
-    const nomorWhatsApp = "6285151947909";
+    const nomorWhatsApp = "6285731442529";
 
     // Membuat URL WhatsApp
     const urlWhatsApp =
