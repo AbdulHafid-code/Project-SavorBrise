@@ -1,0 +1,270 @@
+/* Reset & Pengaturan Dasar */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background-color: #FAF3EA; /* Warna latar krem lembut */
+    color: #1A1A1A;
+    min-height: 100vh;
+    position: relative;
+    overflow-x: hidden;
+}
+
+/* Dekorasi Daun */
+.decor-leaf {
+    position: absolute;
+    pointer-events: none;
+    z-index: 0;
+    width: 65px;
+    height: auto;
+}
+
+.leaf-top-left {
+    top: 85px;
+    left: 4%;
+    transform: rotate(-15deg);
+}
+
+.leaf-top-right {
+    top: 35px;
+    right: 19%;
+    transform: rotate(25deg);
+}
+
+.leaf-center {
+    top: 62%;
+    left: 49.5%;
+    transform: translate(-50%, -50%) rotate(-10deg);
+}
+
+.leaf-bottom-left {
+    bottom: -15px;
+    left: 8%;
+    transform: rotate(20deg);
+}
+
+/* Navbar / Header */
+
+
+/* Container Utama (Masuk & Daftar) */
+.auth-container {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 6rem;
+    padding: 2.5rem 5% 4rem;
+    max-width: 1200px;
+    margin: 0 auto;
+    position: relative;
+    z-index: 5;
+}
+
+/* Kartu Form */
+.auth-card {
+    flex: 1;
+    max-width: 440px;
+    border: 1px solid #9E734B;
+    border-radius: 22px;
+    padding: 2.2rem 2.5rem;
+    background-color: rgba(250, 243, 234, 0.75);
+    display: flex;
+    flex-direction: column;
+}
+
+.auth-card h2 {
+    text-align: center;
+    font-size: 1.65rem;
+    font-weight: 700;
+    color: #000000;
+    margin-bottom: 1.2rem;
+}
+
+.register-card h2 {
+    margin-bottom: 0.6rem;
+}
+
+.subtitle {
+    font-size: 0.85rem;
+    color: #1A1A1A;
+    line-height: 1.45;
+    margin-bottom: 1.4rem;
+    max-width: 260px;
+}
+
+/* Form Elements */
+.auth-form {
+    display: flex;
+    flex-direction: column;
+}
+
+.form-group {
+    margin-bottom: 1.15rem;
+    display: flex;
+    flex-direction: column;
+}
+
+.form-group label {
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: #7A6B5D;
+    margin-bottom: 0.45rem;
+    padding-left: 0.9rem;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 0.9rem 1.2rem;
+    border: 1px solid #9E734B;
+    border-radius: 16px;
+    background-color: transparent;
+    font-size: 0.85rem;
+    color: #333333;
+    outline: none;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.form-group input::placeholder {
+    color: #CDBAA7;
+    font-weight: 500;
+}
+
+.form-group input:focus {
+    border-color: #6E4926;
+    box-shadow: 0 0 0 2px rgba(141, 98, 56, 0.15);
+}
+
+/* Lupa Password */
+.forgot-password {
+    text-align: right;
+    margin-top: 0.4rem;
+}
+
+.forgot-password a {
+    font-size: 0.78rem;
+    font-weight: 600;
+    color: #7A6B5D;
+    text-decoration: none;
+}
+
+.forgot-password a:hover {
+    text-decoration: underline;
+}
+
+/* Tombol Utama (Masuk & Daftar) */
+.btn-primary {
+    width: 72%;
+    margin: 0.8rem auto 0;
+    padding: 0.85rem 1.5rem;
+    background-color: #8D6238;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 15px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+.btn-primary:hover {
+    background-color: #75502C;
+}
+
+.btn-primary:active {
+    transform: scale(0.98);
+}
+
+/* Pembatas "atau" */
+.divider {
+    text-align: center;
+    margin: 0.85rem 0;
+    font-size: 0.82rem;
+    color: #1A1A1A;
+}
+
+/* Tombol Login Sosial (Apple & Google) */
+.social-login {
+    display: flex;
+    flex-direction: column;
+    gap: 0.95rem;
+}
+
+.btn-social {
+    width: 100%;
+    padding: 0.75rem 1.2rem;
+    border: 1px solid #9E734B;
+    border-radius: 15px;
+    background-color: transparent;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.75rem;
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: #000000;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.btn-social:hover {
+    background-color: rgba(141, 98, 56, 0.08);
+}
+
+.social-icon {
+    width: 20px;
+    height: 20px;
+    object-fit: contain;
+}
+
+/* Teks Bawah Kartu (Switch Akun) */
+.auth-switch {
+    text-align: center;
+    font-size: 0.88rem;
+    color: #1A1A1A;
+    margin-top: auto;
+    padding-top: 1.6rem;
+}
+
+.auth-switch a {
+    color: #000000;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.auth-switch a:hover {
+    text-decoration: underline;
+}
+
+/* Responsif untuk Layar Tablet & HP */
+@media (max-width: 960px) {
+    .auth-container {
+        flex-direction: column;
+        align-items: center;
+        gap: 2.5rem;
+    }
+
+    .auth-card {
+        width: 100%;
+    }
+
+    .leaf-center {
+        display: none;
+    }
+}
+
+@media (max-width: 600px) {
+    .nav-links {
+        display: none;
+    }
+
+    .auth-card {
+        padding: 1.8rem 1.4rem;
+    }
+
+    .btn-primary {
+        width: 100%;
+    }
+}
