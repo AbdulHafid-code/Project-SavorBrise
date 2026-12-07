@@ -551,7 +551,7 @@
     },
     {
       "id": 56,
-      "nama": "Choco Berry Crispy Donat",
+      "nama": "Choco Berry Donat",
       "deskripsi": "Minuman cokelat dengan cita rasa choco berry crispy donat yang lembut dan nikmat.",
       "harga": 15000,
       "img": "../assets/menu/choco-berry-crispy-donat.png",
@@ -581,7 +581,7 @@
     },
     {
       "id": 59,
-      "nama": "Matcha Biscoff Crunchy Donat",
+      "nama": "Matcha Crunchy Donat",
       "deskripsi": "Donat lembut dengan topping dan rasa matcha biscoff crunchy donat.",
       "harga": 13000,
       "img": "../assets/menu/matcha-biscoff-crunchy-donat.png",
@@ -591,7 +591,7 @@
     },
     {
       "id": 60,
-      "nama": "Oreo Cookies&Cream Donat",
+      "nama": "Oreo Donat",
       "deskripsi": "Donat lembut dengan topping dan rasa oreo cookies&cream donat.",
       "harga": 13000,
       "img": "../assets/menu/oreo-cookiesandcream-donat.png",
@@ -601,7 +601,7 @@
     },
     {
       "id": 61,
-      "nama": "Redvelvet Dream Donat",
+      "nama": "Redvelvet Donat",
       "deskripsi": "Donat lembut dengan topping dan rasa redvelvet dream donat.",
       "harga": 13000,
       "img": "../assets/menu/redvelvet-dream-donat.png",
@@ -631,7 +631,7 @@
     },
     {
       "id": 64,
-      "nama": "Vanilla Berry Biscoff Donat",
+      "nama": "Vanilla Berry Donat",
       "deskripsi": "Donat lembut dengan topping dan rasa vanilla berry biscoff donat.",
       "harga": 13000,
       "img": "../assets/menu/vanilla-berry-biscoff-donat.png",
@@ -661,7 +661,7 @@
     },
     {
       "id": 67,
-      "nama": "Choco Kunafa Cheese Cake",
+      "nama": "Choco Cheese Cake",
       "deskripsi": "Minuman cokelat dengan cita rasa choco kunafa cheese cake yang lembut dan nikmat.",
       "harga": 39500,
       "img": "../assets/menu/choco-kunafa-cheese-cake.png",
@@ -771,7 +771,7 @@
     },
     {
       "id": 78,
-      "nama": "Rice Bowl Sambal Matah",
+      "nama": "Rice Bowl Samtah",
       "deskripsi": "Nasi dalam bowl dengan lauk dan bumbu sambal matah.",
       "harga": 23000,
       "img": "../assets/menu/rice-bowl-sambal-matah.png",
@@ -781,7 +781,7 @@
     },
     {
       "id": 79,
-      "nama": "Burger Black Monster Cheese",
+      "nama": "Burger Black Monster",
       "deskripsi": "Burger dengan perpaduan burger black monster cheese yang mengenyangkan.",
       "harga": 34000,
       "img": "../assets/menu/burger-black-monster-cheese.png",
@@ -1001,7 +1001,7 @@
     },
     {
       "id": 101,
-      "nama": "Choco Pistachio Kunafa Saltbread",
+      "nama": "Kunafa Saltbread",
       "deskripsi": "Minuman cokelat dengan cita rasa choco pistachio kunafa saltbread yang lembut dan nikmat.",
       "harga": 20000,
       "img": "../assets/menu/choco-pistachio-kunafa-saltbread.png",
@@ -1031,7 +1031,7 @@
     },
     {
       "id": 104,
-      "nama": "Cream & Cookies Croissant",
+      "nama": "Cookies Croissant",
       "deskripsi": "Croissant berlapis yang renyah dengan isian atau rasa cream & cookies croissant.",
       "harga": 22000,
       "img": "../assets/menu/cream-and-cookies-croissant.png",
@@ -1141,7 +1141,7 @@
     },
     {
       "id": 115,
-      "nama": "Strawberry Cream Saltbread",
+      "nama": "Barry Cream Saltbread",
       "deskripsi": "Roti saltbread lembut dengan cita rasa strawberry cream saltbread.",
       "harga": 15000,
       "img": "../assets/menu/strawberry-cream-saltbread.png",

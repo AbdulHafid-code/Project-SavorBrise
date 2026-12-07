@@ -167,6 +167,12 @@ body {
     transform: scale(1.05);
     background: var(--cream-color);
 }
+.katalogSection .kategoriMenu .kategoriCard.aktif {
+    background: var(--cream-color);
+    color: var(--exspreso-color);
+    outline: 2px solid var(--cream-color);
+    font-weight: 600;
+}
 
 .katalogSection .kategoriMenu .kategoriCard img {
     width: 35px;
@@ -502,5 +508,47 @@ body {
         min-width: unset;
         max-width: unset;
         padding: 15px;
+    }
+}
+
+
+
+.menuKosong {
+    grid-column: 1 / -1; /* Aman jika daftarMenu memakai CSS Grid */
+    width: 100%;
+    text-align: center;
+    padding: 50px 24px;
+    margin: 12px 0;
+    border: 1.5px dashed rgba(255, 255, 255, 0.25);
+    border-radius: 16px;
+    background: rgba(255, 255, 255, 0.03);
+}
+
+.menuKosong h3 {
+    font-size: 20px;
+    font-weight: 600;
+    color: var(--cream-color);
+    margin-bottom: 8px;
+}
+
+.menuKosong p {
+    font-size: 14px;
+    color: var(--beige-color);
+    opacity: 0.85;
+    margin: 0;
+}
+
+@media screen and (max-width: 768px) {
+    .menuKosong {
+        padding: 36px 16px;
+        border-radius: 12px;
+    }
+
+    .menuKosong h3 {
+        font-size: 17px;
+    }
+
+    .menuKosong p {
+        font-size: 13px;
     }
 }

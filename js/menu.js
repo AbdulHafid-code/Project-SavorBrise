@@ -1,4 +1,3 @@
-
 const daftarMenu = document.getElementById("daftarMenu");
 const kategoriMenu = document.getElementById("kategoriMenu");
 const searchMenu = document.getElementById("searchMenu");
@@ -12,39 +11,34 @@ let halamanAktif = 1;
 
 // Event tombol keranjang pada katalog
 daftarMenu.addEventListener("click", function(event) {
-
     const tombol = event.target.closest(".btnCart");
-
     if (!tombol) return;
-
+    // mencegah tindakan bawaan browser, misalnya navigasi dari link kartu menu.
     event.preventDefault();
+    // menghentikan event klik agar tidak diteruskan ke elemen induk.
     event.stopPropagation();
-
     const idMenu = tombol.dataset.id;
-
     const menuDipilih = semuaMenu.find(menu =>
         String(menu.id) === String(idMenu)
     );
-
     if (menuDipilih) {
         tambahKeKeranjang(menuDipilih);
     }
-
 });
 
 // mengampil url
-const parameterURL = new URLSearchParams(window.location.search);
-kategoriAktif = parameterURL.get("kategori") || "Semua";
-searchMenu.value = parameterURL.get("search") || "";
-halamanAktif = Math.max(1, Number(parameterURL.get("page")) || 1);
+const parameterURL = new URLSearchParams(window.location.search); //Digunakan untuk mengambil bagian parameter dari URL, yaitu bagian setelah tanda ?
+kategoriAktif = parameterURL.get("kategori") || "Semua"; //mengambil nilai parameter yang bernama kategori
+searchMenu.value = parameterURL.get("search") || ""; //berarti mengambil nilai parameter yang bernama search
+halamanAktif = Math.max(1, Number(parameterURL.get("page")) || 1); //berarti mengambil nilai parameter yang bernama page
 
 // mengubah url
 function ubahURL() {
-    const params = new URLSearchParams();
+    const params = new URLSearchParams(); //Membuat objek kosong untuk menampung parameter URL.
     if (kategoriAktif !== "Semua") {
         params.set("kategori", kategoriAktif);
     }
-    const kataKunci = searchMenu.value.trim();
+    const kataKunci = searchMenu.value.trim(); //mengambil tulisan yang dimasukkan pengguna dan trim() menghapus spasi di awal dan akhir tulisan.
     if (kataKunci !== "") {
         params.set("search", kataKunci);
     }
@@ -52,7 +46,7 @@ function ubahURL() {
         params.set("page", halamanAktif);
     }
     const queryURL = params.toString();
-    history.pushState(
+    history.pushState( //digunakan untuk memperbarui URL tanpa memuat ulang halaman
         {},
         "",
         queryURL ? `?${queryURL}` : window.location.pathname
@@ -72,49 +66,38 @@ function aturKategoriAktif() {
 
 // menampilkan menu
 function tampilkanMenu() {
-
     const kataKunci = searchMenu.value.toLowerCase().trim();
     // Filter menu berdasarkan pencarian dan kategori
     const hasilFilter = semuaMenu.filter(menu => {
-        const cocokSearch =
-            menu.nama.toLowerCase().includes(kataKunci) ||
-            menu.deskripsi.toLowerCase().includes(kataKunci);
-        const cocokKategori =
-            kategoriAktif === "Semua" ||
-            menu.kategori === kategoriAktif;
+        const cocokSearch = menu.nama.toLowerCase().includes(kataKunci) || menu.deskripsi.toLowerCase().includes(kataKunci); //includes() digunakan untuk memeriksa apakah suatu teks mengandung kata tertentu.
+        const cocokKategori = kategoriAktif === "Semua" || menu.kategori === kategoriAktif;
         return cocokSearch && cocokKategori;
     });
 
     // Jika menu tidak ditemukan
     if (hasilFilter.length === 0) {
-
         daftarMenu.innerHTML = `
             <div class="menuKosong">
                 <h3>Menu Tidak Ditemukan</h3>
                 <p>Coba gunakan kata kunci atau kategori lainnya.</p>
             </div>
         `;
-
         pagination.innerHTML = "";
         return;
     }
-
     // Menghitung jumlah halaman
-    const totalHalaman = Math.ceil(
+    const totalHalaman = Math.ceil( //Math.ceil() membulatkan angka ke atas.
         hasilFilter.length / menuPerHalaman
     );
-
     // Memastikan halaman aktif tidak melebihi jumlah halaman
     halamanAktif = Math.min(halamanAktif, totalHalaman);
-
     // Mengambil menu sesuai halaman
     const indexAwal = (halamanAktif - 1) * menuPerHalaman;
     const indexAkhir = indexAwal + menuPerHalaman;
-    const menuDitampilkan = hasilFilter.slice(
+    const menuDitampilkan = hasilFilter.slice( // hasilfilter menu nemampilkan menu sesuai index awal dan index akhir
         indexAwal,
         indexAkhir
     );
-
     // Menampilkan card menu
     daftarMenu.innerHTML = menuDitampilkan.map(menu => `
         <div class="menuCard">
@@ -142,7 +125,6 @@ function tampilkanMenu() {
             </a>
         </div>
     `).join("");
-
     // Membuat pagination
     buatPagination(totalHalaman);
 }
@@ -157,8 +139,7 @@ function buatPagination(totalHalaman) {
         `;
         return;
     }
-
-    // Tombol sebelumnya
+    // Tombol sebelumnya, pref disable kalau di halaman 1
     tombol += `
         <button
             type="button"
@@ -167,14 +148,11 @@ function buatPagination(totalHalaman) {
             <i class="bi bi-chevron-left"></i>
         </button>
     `;
-
     // Menentukan maksimal 3 nomor halaman
-    let halamanAwal = Math.max(1, halamanAktif - 1);
+    let halamanAwal = Math.max(1, halamanAktif - 1); 
     let halamanAkhir = Math.min(totalHalaman, halamanAwal + 2);
-
     // Jika mendekati halaman terakhir
-    halamanAwal = Math.max(1, halamanAkhir - 2);
-
+    halamanAwal = Math.max(1, halamanAkhir - 2); //Digunakan untuk memastikan nomor halaman awal tetap menampilkan maksimal tiga nomor, terutama ketika mendekati halaman terakhir.
     // Menampilkan maksimal 3 nomor
     for (let i = halamanAwal; i <= halamanAkhir; i++) {
         tombol += `
@@ -186,7 +164,6 @@ function buatPagination(totalHalaman) {
             </button>
         `;
     }
-
     // Tombol selanjutnya
     tombol += `
         <button
@@ -206,13 +183,13 @@ pagination.addEventListener("click", function(event) {
     halamanAktif = Number(tombol.dataset.halaman);
     ubahURL();
     tampilkanMenu();
-    daftarMenu.scrollIntoView({
+    daftarMenu.scrollIntoView({ //mengarahkan tampilan browser kembali ke bagian katalog.
         behavior: "smooth",
         block: "start"
     });
 });
 
-// fitur searc
+//Event "input" berjalan setiap kali isi kotak pencarian berubah.
 searchMenu.addEventListener("input", function() {
     halamanAktif = 1;
     tampilkanMenu();
@@ -220,9 +197,9 @@ searchMenu.addEventListener("input", function() {
 
 // Ketika form pencarian disubmit
 formSearch.addEventListener("submit", function(event) {
-    event.preventDefault();
+    event.preventDefault(); //mencegah form melakukan pengiriman bawaan yang menyebabkan halaman dimuat ulang.
     halamanAktif = 1;
-    ubahURL();
+    ubahURL(); //menyimpan kata pencarian ke URL.
     tampilkanMenu();
 });
 
@@ -237,14 +214,9 @@ kategoriMenu.addEventListener("click", function(event) {
     tampilkanMenu();
 });
 
-
-// ===================================
-// MEMBACA KEMBALI URL
-// KETIKA BACK / FORWARD
-// ===================================
-
-window.addEventListener("popstate", function() {
-    const params = new URLSearchParams(window.location.search);
+// MEMBACA KEMBALI URL KETIKA BACK / FORWARD
+window.addEventListener("popstate", function() { //event popstate digunakan untuk mendeteksi perpindahan riwayat URL tersebut.
+    const params = new URLSearchParams(window.location.search); //Membaca bagian parameter di URL saat ini setelah tanda ?
     kategoriAktif = params.get("kategori") || "Semua";
     searchMenu.value = params.get("search") || "";
     halamanAktif = Math.max(
@@ -255,11 +227,7 @@ window.addEventListener("popstate", function() {
     tampilkanMenu();
 });
 
-
-// ===================================
-// MENGAMBIL DATA DARI JSON
-// ===================================
-
+// mengambil data dari json
 fetch("../js/menu.json")
     .then(response => {
         if (!response.ok) {
@@ -270,10 +238,10 @@ fetch("../js/menu.json")
     .then(data => {
         semuaMenu = data;
         // Pastikan kategori dari URL tersedia
-        const kategoriTersedia = Array.from(
+        const kategoriTersedia = Array.from( //mengambil seluruh elemen kategori dan Array.from() mengubah hasilnya menjadi array biasa.
             kategoriMenu.querySelectorAll(".kategoriCard")
         ).map(card => card.dataset.kategori);
-        if (!kategoriTersedia.includes(kategoriAktif)) {
+        if (!kategoriTersedia.includes(kategoriAktif)) { // include digunakan untuk mengecek apakah suatu nilai ada di dalam sebuah array
             kategoriAktif = "Semua";
         }
         aturKategoriAktif();
